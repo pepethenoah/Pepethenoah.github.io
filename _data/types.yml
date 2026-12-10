@@ -1,4 +1,8 @@
 # 글 종류: 글의 머리말에 type: essay 처럼 적어요
-essay:  { ko: "에세이", en: "Essay",  zh: "随笔" }
-paper:  { ko: "논문",   en: "Paper",  zh: "论文" }
-report: { ko: "레포트", en: "Report", zh: "报告" }
+# 종류를 추가하면 writing/ 폴더에 같은 이름의 페이지도 하나 만들어 주세요 (README 참고)
+essay:
+  { ko: "에세이", en: "Essay",  zh: "随笔", menu: { ko: "에세이", en: "Essays",  zh: "随笔" } }
+paper:
+  { ko: "논문",   en: "Paper",  zh: "论文", menu: { ko: "논문",   en: "Papers",  zh: "论文" } }
+report:
+  { ko: "레포트", en: "Report", zh: "报告", menu: { ko: "레포트", en: "Reports", zh: "报告" } }

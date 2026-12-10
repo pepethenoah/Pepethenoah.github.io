@@ -41,9 +41,15 @@
       {%- assign here = page.url -%}
       <a href="{{ '/' | relative_url }}"{% if here == '/' %} class="active"{% endif %}>{% include t.html v=site.data.i18n.nav_main %}</a>
       <a href="{{ '/about/' | relative_url }}"{% if here == '/about/' %} class="active"{% endif %}>{% include t.html v=site.data.i18n.nav_about %}</a>
-      <a href="{{ '/archive/' | relative_url }}"{% if here == '/archive/' %} class="active"{% endif %}>{% include t.html v=site.data.i18n.nav_dates %}</a>
-      <a href="{{ '/topics/' | relative_url }}"{% if here == '/topics/' %} class="active"{% endif %}>{% include t.html v=site.data.i18n.nav_topics %}</a>
-      <a href="#" id="random-post">{% include t.html v=site.data.i18n.nav_random %}</a>
+      {%- if here == '/archive/' or here == '/topics/' or page.layout == 'type' or page.layout == 'post' %}{% assign in_writing = true %}{% else %}{% assign in_writing = false %}{% endif %}
+      <details class="side-group"{% if in_writing %} open{% endif %}>
+        <summary>{% include t.html v=site.data.i18n.nav_writing %}</summary>
+        <a href="{{ '/archive/' | relative_url }}"{% if here == '/archive/' %} class="active"{% endif %}>{% include t.html v=site.data.i18n.nav_dates %}</a>
+        {%- for ty in site.data.types %}{% assign tk = ty[0] %}{% assign tv = ty[1].menu %}{% assign turl = '/writing/' | append: tk | append: '/' %}
+        <a href="{{ turl | relative_url }}"{% if here == turl or page.type == tk and page.layout == 'post' %} class="active"{% endif %}>{% include t.html v=tv %}</a>
+        {%- endfor %}
+        <a href="{{ '/topics/' | relative_url }}"{% if here == '/topics/' %} class="active"{% endif %}>{% include t.html v=site.data.i18n.nav_topics %}</a>
+      </details>
     </nav>
     <p class="side-foot">© {{ site.time | date: "%Y" }} {% include t.html v=site.data.profile.name %}.<br>{% include t.html v=site.data.i18n.rights %}</p>
   </aside>
@@ -70,12 +76,10 @@
     </main>
   </div>
 
-  {%- assign originals = site.posts | where_exp: "p", "p.translation != true" %}
   <script>
     window.SITE = {
       base: {{ site.baseurl | jsonify }},
-      i18n: {{ site.data.i18n | jsonify }},
-      posts: [{% for p in originals %}{{ p.url | relative_url | jsonify }}{% unless forloop.last %},{% endunless %}{% endfor %}]
+      i18n: {{ site.data.i18n | jsonify }}
     };
   </script>
   <script src="{{ '/assets/js/main.js' | relative_url }}"></script>

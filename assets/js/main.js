@@ -93,16 +93,6 @@
     moreBtn.setAttribute('aria-expanded', open);
   });
 
-  /* ── 랜덤 글 ────────────────────────── */
-  var rnd = document.getElementById('random-post');
-  if (rnd) rnd.addEventListener('click', function (e) {
-    e.preventDefault();
-    if (!S.posts.length) return;
-    var pool = S.posts.filter(function (u) { return u !== location.pathname; });
-    if (!pool.length) pool = S.posts;
-    location.href = pool[Math.floor(Math.random() * pool.length)];
-  });
-
   /* ── 검색 ───────────────────────────── */
   var input = document.getElementById('search-input');
   var box = document.getElementById('search-results');

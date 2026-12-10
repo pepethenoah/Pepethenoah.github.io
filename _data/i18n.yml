@@ -1,9 +1,9 @@
 # 사이트 화면 문구 (한국어 / English / 中文)
 nav_main:     { ko: "메인",          en: "Main",            zh: "首页" }
 nav_about:    { ko: "소개",          en: "About Me",        zh: "关于我" }
-nav_dates:    { ko: "날짜별 목록",   en: "List by dates",   zh: "按日期" }
-nav_topics:   { ko: "주제별 목록",   en: "List by topics",  zh: "按主题" }
-nav_random:   { ko: "랜덤 글 보기",  en: "Go to a random post", zh: "随机阅读" }
+nav_writing:  { ko: "글",            en: "Writing",         zh: "文章" }
+nav_dates:    { ko: "전체 글",       en: "All writing",     zh: "全部文章" }
+nav_topics:   { ko: "주제별",        en: "By topic",        zh: "按主题" }
 search:       { ko: "검색",          en: "Search",          zh: "搜索" }
 no_results:   { ko: "검색 결과가 없어요", en: "No results",  zh: "没有结果" }
 about:        { ko: "소개",          en: "About",           zh: "简介" }
@@ -22,4 +22,5 @@ back:         { ko: "← 목록으로",    en: "← Back to list",  zh: "← 返
 menu:         { ko: "메뉴",          en: "Menu",            zh: "菜单" }
 theme:        { ko: "다크/라이트 모드", en: "Dark / light mode", zh: "深色/浅色模式" }
 rights:       { ko: "All rights reserved.", en: "All rights reserved.", zh: "版权所有。" }
+no_posts:     { ko: "아직 올린 글이 없어요.", en: "Nothing here yet.", zh: "暂无文章。" }
 not_found:    { ko: "페이지를 찾을 수 없어요.", en: "Page not found.", zh: "页面不存在。" }

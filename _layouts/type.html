@@ -1,0 +1,13 @@
+---
+layout: default
+---
+{%- assign tyd = site.data.types[page.type] -%}
+{%- assign originals = site.posts | where_exp: "p", "p.translation != true" | where: "type", page.type -%}
+<article class="page">
+  <h1 class="page-title">{% include t.html v=tyd.menu %}</h1>
+  {% if originals.size > 0 %}
+    {% include post-list.html posts=originals %}
+  {% else %}
+    <p class="muted">{% include t.html v=site.data.i18n.no_posts %}</p>
+  {% endif %}
+</article>

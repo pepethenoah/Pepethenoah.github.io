@@ -11,7 +11,8 @@
 | `about.md` | 소개(About Me) 페이지 |
 | `_posts/` | 글 (파일 하나가 글 하나) |
 | `_data/tags.yml` | 주제 태그의 언어별 이름 |
-| `_data/types.yml` | 글 종류(에세이/논문/레포트) 이름 |
+| `_data/types.yml` | 글 종류(에세이/논문/레포트) 이름. 사이드바 '글' 메뉴에 자동으로 나와요 |
+| `writing/` | 종류별 목록 페이지. 종류를 새로 추가하면 여기에 파일도 하나 복사해 `type`과 `permalink`만 바꿔요 |
 | `_data/i18n.yml` | 메뉴, 버튼 등 화면 문구 |
 | `assets/pdf/`, `assets/img/` | PDF 원본, 사진 |
 | `assets/css/style.css` | 디자인 (맨 위 색상 값만 바꿔도 분위기가 바뀌어요) |

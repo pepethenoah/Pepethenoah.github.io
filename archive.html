@@ -1,8 +1,8 @@
 ---
 layout: page
-title: List by dates
+title: All writing
 permalink: /archive/
-heading: { ko: "날짜별 목록", en: "List by dates", zh: "按日期" }
+heading: { ko: "전체 글", en: "All writing", zh: "全部文章" }
 ---
 {%- assign originals = site.posts | where_exp: "p", "p.translation != true" -%}
 {%- assign years = originals | group_by_exp: "p", "p.date | date: '%Y'" -%}

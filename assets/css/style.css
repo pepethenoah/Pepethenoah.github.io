@@ -322,3 +322,18 @@ html[data-lang="ko"] .abstract h2, html[data-lang="zh"] .abstract h2 { letter-sp
 .home-simple .hero-intro { order: 2; }
 .home-simple .cv-link { order: 3; }
 .home-simple .social { order: 4; }
+
+/* 사이드바: 펼치는 '글' 메뉴 */
+.side-group { border-bottom: 1px solid var(--side-line); }
+.side-group summary {
+  list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between;
+  padding: .62rem 1.6rem; font-size: .95rem; color: var(--side-text);
+}
+.side-group summary::-webkit-details-marker { display: none; }
+.side-group summary::after { content: "›"; font-size: 1.1rem; transition: transform .2s; opacity: .7; }
+.side-group[open] summary::after { transform: rotate(90deg); }
+.side-group summary:hover { background: #ffffff0d; }
+.side-nav .side-group a { padding: .42rem 1.6rem .42rem 2.5rem; font-size: .9rem; border-bottom: 0; opacity: .85; }
+.side-nav .side-group a:last-child { padding-bottom: .8rem; }
+.side-nav .side-group a.active, .side-nav .side-group a:hover { opacity: 1; }
+.muted { color: var(--muted); }
