@@ -41,7 +41,7 @@
       {%- assign here = page.url -%}
       <a href="{{ '/' | relative_url }}"{% if here == '/' %} class="active"{% endif %}>{% include t.html v=site.data.i18n.nav_main %}</a>
       <a href="{{ '/about/' | relative_url }}"{% if here == '/about/' %} class="active"{% endif %}>{% include t.html v=site.data.i18n.nav_about %}</a>
-      {%- if here == '/archive/' or here == '/topics/' or page.layout == 'type' or page.layout == 'post' %}{% assign in_writing = true %}{% else %}{% assign in_writing = false %}{% endif %}
+      {%- if here == '/archive/' or here == '/topics/' or here == '/writing/substack/' or page.layout == 'type' or page.layout == 'post' %}{% assign in_writing = true %}{% else %}{% assign in_writing = false %}{% endif %}
       <details class="side-group"{% if in_writing %} open{% endif %}>
         <summary>{% include t.html v=site.data.i18n.nav_writing %}</summary>
         <a href="{{ '/archive/' | relative_url }}"{% if here == '/archive/' %} class="active"{% endif %}>{% include t.html v=site.data.i18n.nav_dates %}</a>
@@ -49,6 +49,9 @@
         <a href="{{ turl | relative_url }}"{% if here == turl or page.type == tk and page.layout == 'post' %} class="active"{% endif %}>{% include t.html v=tv %}</a>
         {%- endfor %}
         <a href="{{ '/topics/' | relative_url }}"{% if here == '/topics/' %} class="active"{% endif %}>{% include t.html v=site.data.i18n.nav_topics %}</a>
+        {%- if site.data.profile.links.substack != "" and site.data.profile.links.substack %}
+        <a href="{{ '/writing/substack/' | relative_url }}"{% if here == '/writing/substack/' %} class="active"{% endif %}>{% include t.html v=site.data.i18n.nav_substack %}</a>
+        {%- endif %}
       </details>
       {%- if site.data.profile.links.substack != "" and site.data.profile.links.substack %}
       <a href="{{ site.data.profile.links.substack }}" target="_blank" rel="noopener">Substack <span class="ext">↗</span></a>

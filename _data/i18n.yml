@@ -3,6 +3,10 @@ nav_main:     { ko: "메인",          en: "Main",            zh: "首页" }
 nav_about:    { ko: "소개",          en: "About Me",        zh: "关于我" }
 nav_writing:  { ko: "아카이브",      en: "Archive",         zh: "文库" }
 nav_dates:    { ko: "전체 글",       en: "All writing",     zh: "全部文章" }
+nav_substack: { ko: "Substack 글",   en: "On Substack",     zh: "Substack 文章" }
+substack_intro: { ko: "Substack에 올린 글이에요. 제목을 누르면 Substack에서 열려요.", en: "Posts I publish on Substack. Titles open on Substack.", zh: "我在 Substack 上发表的文章，点击标题将在 Substack 打开。" }
+substack_empty: { ko: "아직 불러온 글이 없어요.", en: "No posts loaded yet.", zh: "暂未载入文章。" }
+substack_all: { ko: "Substack에서 전체 보기 ↗", en: "See all on Substack ↗", zh: "在 Substack 查看全部 ↗" }
 nav_topics:   { ko: "주제별",        en: "By topic",        zh: "按主题" }
 search:       { ko: "검색",          en: "Search",          zh: "搜索" }
 no_results:   { ko: "검색 결과가 없어요", en: "No results",  zh: "没有结果" }
