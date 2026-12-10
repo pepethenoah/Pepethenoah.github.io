@@ -5,49 +5,61 @@ permalink: /about/
 heading: { ko: "소개", en: "About Me", zh: "关于我" }
 ---
 
-<!-- 언어별로 나눠 적어요. 번역이 없으면 해당 블록을 지워도 돼요 (그럼 그 언어에선 비어 보여요). -->
+<!-- 언어별로 나눠 적어요. 항목 형식: cv-item 블록 하나가 학교/경력 하나 -->
 
 <div data-l="ko" markdown="1">
 
-여기에 나를 더 길게 소개하는 글을 적어 주세요.
-
 ## 학력
-- **○○대학교** △△학과 학사, 2020 – 2024
+
+<div class="cv-item">
+  <div class="cv-head"><strong>북경대학교</strong> <span class="cv-date">2022 – 2028 (졸업 예정)</span></div>
+  <div class="cv-sub">원배학원(元培学院) · 국제관계학원</div>
+  <ul><li>2025.09 – 2027.08 병역으로 휴학</li></ul>
+</div>
 
 ## 경력
-- **□□ 연구실** 학부 연구생, 2023 – 2024
 
-## 관심 분야
-철학, 논리학, 수학
+<div class="cv-item">
+  <div class="cv-head"><strong>국군방첩사령부</strong> <span class="cv-date">2026.02 – 현재 (2027.08 전역 예정)</span></div>
+  <div class="cv-sub">중국어 통·번역병 · 군 복무</div>
+</div>
 
 </div>
 
 <div data-l="en" markdown="1">
 
-Write a longer introduction about yourself here.
-
 ## Education
-- **○○ University**, B.A. in △△, 2020 – 2024
+
+<div class="cv-item">
+  <div class="cv-head"><strong>Peking University</strong> <span class="cv-date">2022 – 2028 (expected)</span></div>
+  <div class="cv-sub">Yuanpei College · School of International Studies</div>
+  <ul><li>Leave of absence for military service, Sep 2025 – Aug 2027</li></ul>
+</div>
 
 ## Experience
-- **□□ Lab**, Undergraduate Researcher, 2023 – 2024
 
-## Interests
-Philosophy, logic, mathematics
+<div class="cv-item">
+  <div class="cv-head"><strong>Defense Counterintelligence Command, ROK Armed Forces</strong> <span class="cv-date">Feb 2026 – present</span></div>
+  <div class="cv-sub">Chinese Interpreter / Translator · Military service (until Aug 2027)</div>
+</div>
 
 </div>
 
 <div data-l="zh" markdown="1">
 
-请在这里更详细地介绍自己。
+## 教育经历
 
-## 学历
-- **○○大学** △△专业 学士，2020 – 2024
+<div class="cv-item">
+  <div class="cv-head"><strong>北京大学</strong> <span class="cv-date">2022 – 2028（预计毕业）</span></div>
+  <div class="cv-sub">元培学院 · 国际关系学院</div>
+  <ul><li>2025.09 – 2027.08 因服兵役休学</li></ul>
+</div>
 
-## 经历
-- **□□ 研究室** 本科研究助理，2023 – 2024
+## 工作经历
 
-## 研究兴趣
-哲学、逻辑学、数学
+<div class="cv-item">
+  <div class="cv-head"><strong>韩国国军防谍司令部</strong> <span class="cv-date">2026.02 – 至今（预计2027.08退伍）</span></div>
+  <div class="cv-sub">中文口笔译兵 · 服兵役</div>
+</div>
 
 </div>

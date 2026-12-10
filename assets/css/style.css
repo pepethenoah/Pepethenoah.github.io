@@ -337,3 +337,16 @@ html[data-lang="ko"] .abstract h2, html[data-lang="zh"] .abstract h2 { letter-sp
 .side-nav .side-group a:last-child { padding-bottom: .8rem; }
 .side-nav .side-group a.active, .side-nav .side-group a:hover { opacity: 1; }
 .muted { color: var(--muted); }
+
+/* 소개 페이지: 학력·경력 항목 */
+.cv-item { padding: .9rem 0 1rem; border-bottom: 1px solid var(--line); }
+.cv-item:last-child { border-bottom: 0; }
+.cv-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .2rem 1rem; }
+.cv-head strong { font-size: 1.08rem; }
+.cv-date { color: var(--muted); font-size: .88rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.cv-sub { color: var(--muted); font-size: .95rem; margin-top: .1rem; }
+.cv-item ul { margin: .45rem 0 0; padding-left: 1.2rem; font-size: .92rem; }
+.page h2 { font-size: .82rem; letter-spacing: .22em; text-transform: uppercase; color: var(--accent); font-weight: 600; margin: 2.6rem 0 .3rem; }
+.page h2:first-child { margin-top: 0; }
+html[data-lang="ko"] .page h2, html[data-lang="zh"] .page h2 { letter-spacing: .06em; font-size: .9rem; }
+.post-body h2 { letter-spacing: 0; text-transform: none; }
