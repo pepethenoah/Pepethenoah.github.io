@@ -9,6 +9,7 @@ cv_pdf: ""                     # 예: /assets/pdf/cv.pdf (비워두면 이력서
 links:                         # 비워두면 아이콘이 숨겨져요
   email: ""
   github: "https://github.com/pepethenoah"
+  substack: "https://substack.com/@nomad4319"
   linkedin: ""
   scholar: ""
 

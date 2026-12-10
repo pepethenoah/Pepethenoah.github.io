@@ -50,6 +50,9 @@
         {%- endfor %}
         <a href="{{ '/topics/' | relative_url }}"{% if here == '/topics/' %} class="active"{% endif %}>{% include t.html v=site.data.i18n.nav_topics %}</a>
       </details>
+      {%- if site.data.profile.links.substack != "" and site.data.profile.links.substack %}
+      <a href="{{ site.data.profile.links.substack }}" target="_blank" rel="noopener">Substack <span class="ext">↗</span></a>
+      {%- endif %}
     </nav>
     <p class="side-foot">© {{ site.time | date: "%Y" }} {% include t.html v=site.data.profile.name %}.<br>{% include t.html v=site.data.i18n.rights %}</p>
   </aside>

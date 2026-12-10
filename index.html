@@ -21,6 +21,7 @@ wide: true
       {% if prof.cv_pdf != "" and prof.cv_pdf %}<a class="cv-link" href="{{ prof.cv_pdf | relative_url }}" target="_blank" rel="noopener">{% include t.html v=site.data.i18n.cv %}</a>{% endif %}
       <div class="social">
         {% if prof.links.scholar != "" and prof.links.scholar %}<a href="{{ prof.links.scholar }}" aria-label="Google Scholar">{% include icons.html name="scholar" %}</a>{% endif %}
+        {% if prof.links.substack != "" and prof.links.substack %}<a href="{{ prof.links.substack }}" aria-label="Substack" target="_blank" rel="noopener">{% include icons.html name="substack" %}</a>{% endif %}
         {% if prof.links.github != "" and prof.links.github %}<a href="{{ prof.links.github }}" aria-label="GitHub">{% include icons.html name="github" %}</a>{% endif %}
         {% if prof.links.linkedin != "" and prof.links.linkedin %}<a href="{{ prof.links.linkedin }}" aria-label="LinkedIn">{% include icons.html name="linkedin" %}</a>{% endif %}
         {% if prof.links.email != "" and prof.links.email %}<a href="mailto:{{ prof.links.email }}" aria-label="Email">{% include icons.html name="email" %}</a>{% endif %}
