@@ -3,6 +3,7 @@ name:    { ko: "오노아", en: "Noah Oh", zh: "吴挪亚" }
 tagline:                       # 한 줄 소개 (비워두면 숨김). 예: { ko: "...", en: "...", zh: "..." }
 
 photo: ""                      # 예: /assets/img/profile.jpg (비워두면 이름 첫 글자)
+substack_feed: "https://nomad4319.substack.com/feed"   # Substack 글 목록 주소
 show_recent: false            # true 로 바꾸면 메인에 최근 글 목록이 보여요
 cv_pdf: ""                     # 예: /assets/pdf/cv.pdf (비워두면 이력서 링크 숨김)
 
