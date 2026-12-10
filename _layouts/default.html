@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ko" data-lang="ko" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.excerpt | default: site.description | strip_html | strip_newlines | truncate: 160 }}">
+  <script>
+    /* 언어·테마·사이드바 상태를 화면이 그려지기 전에 적용 (깜빡임 방지) */
+    (function () {
+      var d = document.documentElement, s = localStorage;
+      var lang = s.getItem('lang');
+      if (!lang) {
+        var n = (navigator.language || '').toLowerCase();
+        lang = n.indexOf('zh') === 0 ? 'zh' : n.indexOf('en') === 0 ? 'en' : 'ko';
+      }
+      d.setAttribute('data-lang', lang);
+      d.lang = lang === 'zh' ? 'zh-CN' : lang;
+      var theme = s.getItem('theme') ||
+        (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      d.setAttribute('data-theme', theme);
+      if (s.getItem('sidebar') === 'closed' || window.innerWidth < 900) d.classList.add('sidebar-closed');
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700&family=Noto+Serif+SC:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="{{ '/assets/fonts/cmu-serif.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  {% if page.math %}
+  <script>
+    window.MathJax = { svg: { fontCache: 'global' } };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+  {% endif %}
+</head>
+<body>
+  <aside class="sidebar" id="sidebar">
+    <a class="side-brand" href="{{ '/' | relative_url }}">{% include t.html v=site.data.profile.name %}</a>
+    <nav class="side-nav">
+      {%- assign here = page.url -%}
+      <a href="{{ '/' | relative_url }}"{% if here == '/' %} class="active"{% endif %}>{% include t.html v=site.data.i18n.nav_main %}</a>
+      <a href="{{ '/about/' | relative_url }}"{% if here == '/about/' %} class="active"{% endif %}>{% include t.html v=site.data.i18n.nav_about %}</a>
+      <a href="{{ '/archive/' | relative_url }}"{% if here == '/archive/' %} class="active"{% endif %}>{% include t.html v=site.data.i18n.nav_dates %}</a>
+      <a href="{{ '/topics/' | relative_url }}"{% if here == '/topics/' %} class="active"{% endif %}>{% include t.html v=site.data.i18n.nav_topics %}</a>
+      <a href="#" id="random-post">{% include t.html v=site.data.i18n.nav_random %}</a>
+    </nav>
+    <p class="side-foot">© {{ site.time | date: "%Y" }} {% include t.html v=site.data.profile.name %}.<br>{% include t.html v=site.data.i18n.rights %}</p>
+  </aside>
+  <div class="backdrop" id="backdrop"></div>
+
+  <div class="shell">
+    <header class="topbar">
+      <button class="icon-btn" id="menu-btn" data-i18n-label="menu">{% include icons.html name="menu" %}</button>
+      <a class="top-title" href="{{ '/' | relative_url }}">{% include t.html v=site.data.profile.name %}</a>
+      <div class="search">
+        <input type="search" id="search-input" autocomplete="off" data-i18n-ph="search" placeholder="검색">
+        <div class="search-results" id="search-results" hidden></div>
+      </div>
+      <div class="top-tools">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button data-set-lang="ko">KO</button><button data-set-lang="en">EN</button><button data-set-lang="zh">中文</button>
+        </div>
+        <button class="icon-btn" id="theme-btn" data-i18n-label="theme">{% include icons.html name="moon" %}{% include icons.html name="sun" %}</button>
+      </div>
+    </header>
+
+    <main class="content{% if page.wide %} wide{% endif %}">
+      {{ content }}
+    </main>
+  </div>
+
+  {%- assign originals = site.posts | where_exp: "p", "p.translation != true" %}
+  <script>
+    window.SITE = {
+      base: {{ site.baseurl | jsonify }},
+      i18n: {{ site.data.i18n | jsonify }},
+      posts: [{% for p in originals %}{{ p.url | relative_url | jsonify }}{% unless forloop.last %},{% endunless %}{% endfor %}]
+    };
+  </script>
+  <script src="{{ '/assets/js/main.js' | relative_url }}"></script>
+</body>
+</html>

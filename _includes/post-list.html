@@ -1,0 +1,11 @@
+{%- comment -%} include.posts = 원문 글 목록. 번역본은 같은 ref로 묶여 현재 언어에 맞게 하나만 보여요 {%- endcomment -%}
+<ul class="post-list">
+{%- for p in include.posts -%}
+  {%- if p.ref -%}
+    {%- assign fam = site.posts | where: "ref", p.ref -%}
+    {%- for q in fam %}{% include post-item.html p=q %}{% endfor -%}
+  {%- else -%}
+    {% include post-item.html p=p %}
+  {%- endif -%}
+{%- endfor -%}
+</ul>

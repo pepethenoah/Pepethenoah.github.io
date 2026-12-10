@@ -1,0 +1,8 @@
+# 주제 태그 이름 번역. 글에는 왼쪽 영어 키를 적어요 (tags: [philosophy, writing])
+# 여기에 없는 태그는 적은 그대로 보여요.
+philosophy:  { ko: "철학",   en: "Philosophy",  zh: "哲学" }
+writing:     { ko: "글쓰기", en: "Writing",     zh: "写作" }
+mathematics: { ko: "수학",   en: "Mathematics", zh: "数学" }
+logic:       { ko: "논리학", en: "Logic",       zh: "逻辑学" }
+economics:   { ko: "경제학", en: "Economics",   zh: "经济学" }
+society:     { ko: "사회",   en: "Society",     zh: "社会" }

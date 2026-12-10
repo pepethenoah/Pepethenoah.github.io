@@ -1,0 +1,56 @@
+# ── 메인 화면에 보이는 내 정보 ──────────────────────
+name:    { ko: "홍길동", en: "Gildong Hong", zh: "洪吉童" }
+tagline: { ko: "생각을 글로 정리하는 사람", en: "Thinking out loud, in writing", zh: "用文字整理思考的人" }
+
+photo: ""                      # 예: /assets/img/profile.jpg (비워두면 이름 첫 글자)
+cv_pdf: ""                     # 예: /assets/pdf/cv.pdf (비워두면 이력서 링크 숨김)
+
+links:                         # 비워두면 아이콘이 숨겨져요
+  email: "you@example.com"
+  github: "https://github.com/"
+  linkedin: ""
+  scholar: ""
+
+intro:
+  ko: |
+    안녕하세요, **홍길동**입니다. 여기에 두세 문장으로 자기소개를 적어 주세요.
+    지금 무엇을 공부하거나 일하고 있는지, 어떤 질문에 관심이 있는지 쓰면 좋아요.
+
+    이 사이트에는 그동안 쓴 [에세이, 논문, 레포트](/topics/)를 모아 두었습니다.
+  en: |
+    Hi, I'm **Gildong Hong**. Write a short introduction about yourself here —
+    what you study or work on, and the questions you care about.
+
+    This site collects my [essays, papers, and reports](/topics/).
+  zh: |
+    你好，我是**洪吉童**。请在这里用两三句话介绍自己，
+    比如你正在学习或从事什么，对哪些问题感兴趣。
+
+    本站收录了我写过的[随笔、论文和报告](/topics/)。
+
+about:
+  ko: |
+    ○○대학교에서 △△를 전공했습니다. 학력, 경력, 관심 분야를 짧게 적는 자리예요.
+
+    자세한 이력은 [소개](/about/) 페이지에 있습니다.
+  en: |
+    I studied △△ at ○○ University. Briefly list your education,
+    experience, and interests here.
+
+    More on the [About](/about/) page.
+  zh: |
+    我在○○大学主修△△。在这里简要写下你的学历、经历和兴趣。
+
+    详见[关于我](/about/)页面。
+
+news:                          # 위에서부터 최신순. 처음 4개만 보이고 나머지는 '더 보기'
+  - date: "2026.12"
+    text: { ko: "개인 웹사이트를 열었습니다", en: "Launched this website", zh: "开设了个人网站" }
+  - date: "2026.11"
+    text: { ko: "에세이 「글쓰기에 관하여」를 올렸습니다", en: "Posted the essay “On Writing”", zh: "发布随笔《论写作》" }
+  - date: "2026.09"
+    text: { ko: "샘플 논문을 공개했습니다", en: "Published a sample paper", zh: "发表了一篇示例论文" }
+  - date: "2026.06"
+    text: { ko: "학기 레포트를 정리해 올렸습니다", en: "Uploaded a term report", zh: "上传了学期报告" }
+  - date: "2026.03"
+    text: { ko: "새 학기를 시작했습니다", en: "Started a new semester", zh: "开始了新学期" }

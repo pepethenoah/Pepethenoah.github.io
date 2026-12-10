@@ -1,0 +1,3 @@
+Computer Modern Unicode (CMU Serif) fonts by Andrey V. Panov, based on Donald Knuth's Computer Modern.
+Source: https://cm-unicode.sourceforge.io/
+Licensed under the SIL Open Font License, Version 1.1: https://openfontlicense.org/open-font-license-official-text/

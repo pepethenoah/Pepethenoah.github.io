@@ -1,0 +1,49 @@
+---
+layout: page
+title: List by topics
+permalink: /topics/
+heading: { ko: "주제별 목록", en: "List by topics", zh: "按主题" }
+---
+{%- assign originals = site.posts | where_exp: "p", "p.translation != true" -%}
+
+<p class="index-label">{% include t.html v=site.data.i18n.types %}</p>
+<ul class="topic-index inline">
+{%- for t in site.data.types -%}
+  {%- assign n = originals | where: "type", t[0] | size -%}
+  {%- if n > 0 %}
+  <li><a href="#type-{{ t[0] }}">{% assign tv = t[1] %}{% include t.html v=tv %}</a> <span class="count">({{ n }})</span></li>
+  {%- endif -%}
+{%- endfor %}
+</ul>
+
+<p class="index-label">{% include t.html v=site.data.i18n.topics %}</p>
+<ul class="topic-index">
+{%- assign tags = site.tags | sort -%}
+{%- for tag in tags -%}
+  {%- assign tp = tag[1] | where_exp: "p", "p.translation != true" -%}
+  {%- if tp.size > 0 %}
+  <li><a href="#{{ tag[0] | slugify }}">{% assign tk = tag[0] %}{% include tag-label.html tag=tk %}</a> <span class="count">({{ tp.size }})</span></li>
+  {%- endif -%}
+{%- endfor %}
+</ul>
+
+<div class="topic-sections">
+{%- for t in site.data.types -%}
+  {%- assign tp = originals | where: "type", t[0] -%}
+  {%- if tp.size > 0 %}
+  <section id="type-{{ t[0] }}">
+    <h2>{% assign tv = t[1] %}{% include t.html v=tv %}</h2>
+    {% include post-list.html posts=tp %}
+  </section>
+  {%- endif -%}
+{%- endfor -%}
+{%- for tag in tags -%}
+  {%- assign tp = tag[1] | where_exp: "p", "p.translation != true" -%}
+  {%- if tp.size > 0 %}
+  <section id="{{ tag[0] | slugify }}">
+    <h2># {% assign tk = tag[0] %}{% include tag-label.html tag=tk %}</h2>
+    {% include post-list.html posts=tp %}
+  </section>
+  {%- endif -%}
+{%- endfor %}
+</div>

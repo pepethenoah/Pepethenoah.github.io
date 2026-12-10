@@ -1,0 +1,2 @@
+{%- assign tl = site.data.tags[include.tag] -%}
+{%- if tl -%}{% include t.html v=tl %}{%- else -%}{{ include.tag }}{%- endif -%}

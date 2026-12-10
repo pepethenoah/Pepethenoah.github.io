@@ -1,0 +1,5 @@
+{%- comment -%} 마크다운 문단을 세 언어로 출력 {%- endcomment -%}
+{%- assign v = include.v -%}
+<div data-l="ko">{{ v.ko | default: v.en | markdownify }}</div>
+<div data-l="en">{{ v.en | default: v.ko | markdownify }}</div>
+<div data-l="zh">{{ v.zh | default: v.en | default: v.ko | markdownify }}</div>

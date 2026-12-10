@@ -1,0 +1,5 @@
+{%- comment -%} 짧은 문구를 세 언어로 출력: {% include t.html v=site.data.i18n.search %} {%- endcomment -%}
+{%- assign v = include.v -%}
+{%- if v.ko or v.en or v.zh -%}
+<span data-l="ko">{{ v.ko | default: v.en }}</span><span data-l="en">{{ v.en | default: v.ko }}</span><span data-l="zh">{{ v.zh | default: v.en | default: v.ko }}</span>
+{%- else -%}{{ v }}{%- endif -%}

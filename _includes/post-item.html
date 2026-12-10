@@ -1,0 +1,9 @@
+{%- assign it = include.p -%}
+<li class="post-item"{% if it.ref %} data-ref="{{ it.ref }}"{% endif %} data-plang="{{ it.lang | default: 'ko' }}"{% if it.translation %} data-tr{% endif %}>
+  <time datetime="{{ it.date | date_to_xmlschema }}">{{ it.date | date: "%Y.%m.%d" }}</time>
+  <span class="post-item-main">
+    <a href="{{ it.url | relative_url }}">{{ it.title }}</a>
+    {%- assign tyl = site.data.types[it.type] -%}{%- if tyl %} <span class="badge">{% include t.html v=tyl %}</span>{% endif -%}
+    {%- assign pl = it.lang | default: 'ko' %} <span class="badge lang-badge" data-for="{{ pl }}">{% case pl %}{% when 'en' %}EN{% when 'zh' %}中文{% else %}한국어{% endcase %}</span>
+  </span>
+</li>

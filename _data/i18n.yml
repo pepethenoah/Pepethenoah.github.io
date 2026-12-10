@@ -1,0 +1,25 @@
+# 사이트 화면 문구 (한국어 / English / 中文)
+nav_main:     { ko: "메인",          en: "Main",            zh: "首页" }
+nav_about:    { ko: "소개",          en: "About Me",        zh: "关于我" }
+nav_dates:    { ko: "날짜별 목록",   en: "List by dates",   zh: "按日期" }
+nav_topics:   { ko: "주제별 목록",   en: "List by topics",  zh: "按主题" }
+nav_random:   { ko: "랜덤 글 보기",  en: "Go to a random post", zh: "随机阅读" }
+search:       { ko: "검색",          en: "Search",          zh: "搜索" }
+no_results:   { ko: "검색 결과가 없어요", en: "No results",  zh: "没有结果" }
+about:        { ko: "소개",          en: "About",           zh: "简介" }
+news:         { ko: "소식",          en: "News",            zh: "动态" }
+recent:       { ko: "최근 글",       en: "Recent writing",  zh: "最新文章" }
+more:         { ko: "더 보기",       en: "more",            zh: "更多" }
+less:         { ko: "접기",          en: "less",            zh: "收起" }
+all_posts:    { ko: "전체 글 보기 →", en: "All writing →",  zh: "全部文章 →" }
+types:        { ko: "종류",          en: "Types",           zh: "类型" }
+topics:       { ko: "주제",          en: "Topics",          zh: "主题" }
+cv:           { ko: "이력서",        en: "Curriculum Vitae", zh: "简历" }
+read_in:      { ko: "다른 언어로 읽기", en: "Read in",       zh: "其他语言" }
+pdf:          { ko: "PDF 보기",      en: "View PDF",        zh: "查看 PDF" }
+abstract:     { ko: "초록",          en: "Abstract",        zh: "摘要" }
+back:         { ko: "← 목록으로",    en: "← Back to list",  zh: "← 返回列表" }
+menu:         { ko: "메뉴",          en: "Menu",            zh: "菜单" }
+theme:        { ko: "다크/라이트 모드", en: "Dark / light mode", zh: "深色/浅色模式" }
+rights:       { ko: "All rights reserved.", en: "All rights reserved.", zh: "版权所有。" }
+not_found:    { ko: "페이지를 찾을 수 없어요.", en: "Page not found.", zh: "页面不存在。" }

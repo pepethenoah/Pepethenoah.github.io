@@ -1,0 +1,56 @@
+---
+layout: default
+wide: true
+---
+{%- assign prof = site.data.profile -%}
+<section class="hero">
+  <h1 class="hero-name">{% include t.html v=prof.name %}</h1>
+  <p class="hero-tagline">{% include t.html v=prof.tagline %}</p>
+
+  <div class="hero-body">
+    <div class="hero-side">
+      <div class="avatar">
+        {%- if prof.photo != "" and prof.photo -%}
+        <img src="{{ prof.photo | relative_url }}" alt="">
+        {%- else -%}
+        <span data-l="ko">{{ prof.name.ko | slice: 0 }}</span><span data-l="en">{{ prof.name.en | slice: 0 }}</span><span data-l="zh">{{ prof.name.zh | slice: 0 }}</span>
+        {%- endif -%}
+      </div>
+      {% if prof.cv_pdf != "" and prof.cv_pdf %}<a class="cv-link" href="{{ prof.cv_pdf | relative_url }}" target="_blank" rel="noopener">{% include t.html v=site.data.i18n.cv %}</a>{% endif %}
+      <div class="social">
+        {% if prof.links.scholar != "" and prof.links.scholar %}<a href="{{ prof.links.scholar }}" aria-label="Google Scholar">{% include icons.html name="scholar" %}</a>{% endif %}
+        {% if prof.links.github != "" and prof.links.github %}<a href="{{ prof.links.github }}" aria-label="GitHub">{% include icons.html name="github" %}</a>{% endif %}
+        {% if prof.links.linkedin != "" and prof.links.linkedin %}<a href="{{ prof.links.linkedin }}" aria-label="LinkedIn">{% include icons.html name="linkedin" %}</a>{% endif %}
+        {% if prof.links.email != "" and prof.links.email %}<a href="mailto:{{ prof.links.email }}" aria-label="Email">{% include icons.html name="email" %}</a>{% endif %}
+      </div>
+    </div>
+    <div class="hero-intro prose">
+      {% include tb.html v=prof.intro %}
+    </div>
+  </div>
+</section>
+
+<div class="two-col">
+  <section>
+    <h2 class="label">{% include t.html v=site.data.i18n.about %}</h2>
+    <div class="prose small">{% include tb.html v=prof.about %}</div>
+  </section>
+  <section>
+    <h2 class="label">{% include t.html v=site.data.i18n.news %}
+      {% if prof.news.size > 4 %}<button class="more-btn" id="news-more" aria-expanded="false"><span class="when-closed">{% include t.html v=site.data.i18n.more %}</span><span class="when-open">{% include t.html v=site.data.i18n.less %}</span> <span class="chev">⌄</span></button>{% endif %}
+    </h2>
+    <ul class="news" id="news">
+      {% for n in prof.news %}
+      <li{% if forloop.index > 4 %} class="extra"{% endif %}><time>{{ n.date }}</time><span>{% include t.html v=n.text %}</span></li>
+      {% endfor %}
+    </ul>
+  </section>
+</div>
+
+<section class="recent">
+  <h2 class="label">{% include t.html v=site.data.i18n.recent %}</h2>
+  {%- assign originals = site.posts | where_exp: "p", "p.translation != true" -%}
+  {% assign recent = originals | slice: 0, 5 %}
+  {% include post-list.html posts=recent %}
+  <p class="all-link"><a href="{{ '/archive/' | relative_url }}">{% include t.html v=site.data.i18n.all_posts %}</a></p>
+</section>

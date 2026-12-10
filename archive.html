@@ -1,0 +1,12 @@
+---
+layout: page
+title: List by dates
+permalink: /archive/
+heading: { ko: "날짜별 목록", en: "List by dates", zh: "按日期" }
+---
+{%- assign originals = site.posts | where_exp: "p", "p.translation != true" -%}
+{%- assign years = originals | group_by_exp: "p", "p.date | date: '%Y'" -%}
+{% for y in years %}
+<h2 class="year">{{ y.name }}</h2>
+{% include post-list.html posts=y.items %}
+{% endfor %}

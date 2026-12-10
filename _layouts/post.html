@@ -1,0 +1,40 @@
+---
+layout: default
+---
+{%- assign plang = page.lang | default: 'ko' -%}
+{%- if page.ref %}{% assign fam = site.posts | where: "ref", page.ref %}{% endif -%}
+<article class="post" lang="{% if plang == 'zh' %}zh-CN{% else %}{{ plang }}{% endif %}" data-post-lang="{{ plang }}"
+  data-variants='{ {%- for q in fam -%}"{{ q.lang | default: "ko" }}":"{{ q.url | relative_url }}"{% unless forloop.last %},{% endunless %}{%- endfor -%} }'>
+  <header class="post-head">
+    <p class="post-kicker">
+      {% assign tyl = site.data.types[page.type] %}{% if tyl %}{% include t.html v=tyl %} · {% endif %}
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y.%m.%d" }}</time>
+    </p>
+    <h1 class="post-title">{{ page.title }}</h1>
+    {% if page.subtitle %}<p class="post-subtitle">{{ page.subtitle }}</p>{% endif %}
+    <div class="post-meta">
+      {% for tag in page.tags %}<a class="tag" href="{{ '/topics/' | relative_url }}#{{ tag | slugify }}">{% include tag-label.html tag=tag %}</a>{% endfor %}
+      {% if page.pdf %}<a class="pdf-btn" href="{{ page.pdf | relative_url }}" target="_blank" rel="noopener">{% include t.html v=site.data.i18n.pdf %} ↗</a>{% endif %}
+    </div>
+    {% if fam.size > 1 %}
+    <p class="post-variants">{% include t.html v=site.data.i18n.read_in %}:
+      {% for q in fam %}{% assign ql = q.lang | default: 'ko' %}{% unless ql == plang %}<a href="{{ q.url | relative_url }}" data-goto-lang="{{ ql }}">{% case ql %}{% when 'en' %}English{% when 'zh' %}中文{% else %}한국어{% endcase %}</a>{% endunless %}{% endfor %}
+    </p>
+    {% endif %}
+  </header>
+
+  {% if page.abstract %}
+  <section class="abstract">
+    <h2>{% include t.html v=site.data.i18n.abstract %}</h2>
+    {{ page.abstract | markdownify }}
+  </section>
+  {% endif %}
+
+  <div class="post-body">
+    {{ content }}
+  </div>
+
+  <footer class="post-foot">
+    <a href="{{ '/archive/' | relative_url }}">{% include t.html v=site.data.i18n.back %}</a>
+  </footer>
+</article>

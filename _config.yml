@@ -1,0 +1,21 @@
+# ── 사이트 기본 설정 ─────────────────────────────
+title: "홍길동"            # 브라우저 탭에 보이는 이름
+description: "에세이, 논문, 레포트를 모아두는 곳"
+url: ""                    # 예: https://아이디.github.io
+baseurl: ""                # 아이디.github.io 저장소면 비워두세요
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter_opts:
+    disable: true
+
+permalink: /:year/:month/:title/
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+  - scope: { path: "" }
+    values: { layout: default }
+
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]
