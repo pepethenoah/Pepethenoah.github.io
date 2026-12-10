@@ -3,6 +3,8 @@ layout: default
 wide: true
 ---
 {%- assign prof = site.data.profile -%}
+{%- if prof.about or prof.news.size > 0 or prof.show_recent %}{% assign simple = false %}{% else %}{% assign simple = true %}{% endif -%}
+<div class="{% if simple %}home-simple{% endif %}">
 <section class="hero">
   <h1 class="hero-name">{% include t.html v=prof.name %}</h1>
   {% if prof.tagline %}<p class="hero-tagline">{% include t.html v=prof.tagline %}</p>{% else %}<div class="hero-gap"></div>{% endif %}
@@ -53,6 +55,7 @@ wide: true
 </div>
 {%- endif %}
 
+{% if prof.show_recent %}
 <section class="recent">
   <h2 class="label">{% include t.html v=site.data.i18n.recent %}</h2>
   {%- assign originals = site.posts | where_exp: "p", "p.translation != true" -%}
@@ -60,3 +63,5 @@ wide: true
   {% include post-list.html posts=recent %}
   <p class="all-link"><a href="{{ '/archive/' | relative_url }}">{% include t.html v=site.data.i18n.all_posts %}</a></p>
 </section>
+{% endif %}
+</div>

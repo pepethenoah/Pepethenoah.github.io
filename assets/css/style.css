@@ -310,3 +310,15 @@ html[data-lang="ko"] .index-label, html[data-lang="zh"] .index-label,
 html[data-lang="ko"] .abstract h2, html[data-lang="zh"] .abstract h2 { letter-spacing: .06em; font-size: .9rem; }
 .hero-gap { height: 2.2rem; }
 .one-col { margin-top: 4.5rem; max-width: 640px; }
+
+/* 단순한 메인: 가운데 정렬, 화면 세로 중앙 */
+.home-simple .hero { min-height: calc(100vh - 62px - 9rem); display: flex; flex-direction: column; justify-content: center; }
+.home-simple .hero-body { grid-template-columns: 1fr; justify-items: center; gap: 1.6rem; text-align: center; }
+.home-simple .hero-intro { max-width: 560px; }
+.home-simple .hero-name { margin-bottom: 2.4rem; }
+.home-simple .hero-gap { display: none; }
+.home-simple .hero-side { display: contents; }
+.home-simple .avatar { order: 1; }
+.home-simple .hero-intro { order: 2; }
+.home-simple .cv-link { order: 3; }
+.home-simple .social { order: 4; }
