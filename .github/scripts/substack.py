@@ -32,6 +32,13 @@ def feed_url():
     if not m:
         sys.exit("No Substack link in _data/profile.yml")
     handle = m.group(1)
+    # Most people's publication lives at <handle>.substack.com: try that first.
+    guess = f"https://{handle}.substack.com/feed"
+    try:
+        get(guess)
+        return guess
+    except Exception as e:
+        print(f"{guess} not usable ({e}); asking the Substack profile API")
     data = json.loads(get(f"https://substack.com/api/v1/user/{handle}/public_profile"))
     pub = data.get("primaryPublication") or {}
     if not pub:
