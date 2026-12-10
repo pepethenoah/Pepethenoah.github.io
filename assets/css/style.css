@@ -350,3 +350,5 @@ html[data-lang="ko"] .abstract h2, html[data-lang="zh"] .abstract h2 { letter-sp
 .page h2:first-child { margin-top: 0; }
 html[data-lang="ko"] .page h2, html[data-lang="zh"] .page h2 { letter-spacing: .06em; font-size: .9rem; }
 .post-body h2 { letter-spacing: 0; text-transform: none; }
+.cv-list { margin: .8rem 0 0; padding-left: 1.2rem; font-size: 1rem; }
+.cv-list li { padding: .25rem 0; }

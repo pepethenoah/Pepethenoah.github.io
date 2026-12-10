@@ -17,12 +17,25 @@ heading: { ko: "소개", en: "About Me", zh: "关于我" }
   <ul><li>2025.09 – 2027.08 병역으로 휴학</li></ul>
 </div>
 
+<div class="cv-item">
+  <div class="cv-head"><strong>북경대학교 HSBC 경영대학원</strong> <span class="cv-date">2023 – 2024</span></div>
+  <div class="cv-sub">국제금융</div>
+  <ul><li>선전(중국)과 옥스퍼드(영국)에서 영어로 진행되는 1년 과정의 융합 프로그램</li></ul>
+</div>
+
 ## 경력
 
 <div class="cv-item">
   <div class="cv-head"><strong>국군방첩사령부</strong> <span class="cv-date">2026.02 – 현재 (2027.08 전역 예정)</span></div>
   <div class="cv-sub">중국어 통·번역병 · 군 복무</div>
 </div>
+
+## 수상 및 장학금
+
+<ul class="cv-list">
+  <li>Bridge Trust 장학금</li>
+  <li>북경대학교 HSBC 경영대학원(PHBS) 학부 장학금</li>
+</ul>
 
 </div>
 
@@ -36,6 +49,12 @@ heading: { ko: "소개", en: "About Me", zh: "关于我" }
   <ul><li>Leave of absence for military service, Sep 2025 – Aug 2027</li></ul>
 </div>
 
+<div class="cv-item">
+  <div class="cv-head"><strong>Peking University HSBC Business School</strong> <span class="cv-date">2023 – 2024</span></div>
+  <div class="cv-sub">International Finance</div>
+  <ul><li>Year-long interdisciplinary programme taught in English at the Peking University HSBC Business School in Shenzhen (China) and Oxford (UK)</li></ul>
+</div>
+
 ## Experience
 
 <div class="cv-item">
@@ -43,6 +62,13 @@ heading: { ko: "소개", en: "About Me", zh: "关于我" }
   <div class="cv-sub">Formerly Defense Counterintelligence Command · ROK Armed Forces</div>
   <div class="cv-sub">Chinese Interpreter / Translator · Military service (until Aug 2027)</div>
 </div>
+
+## Awards and Scholarships
+
+<ul class="cv-list">
+  <li>Bridge Trust Scholarship</li>
+  <li>PHBS Undergraduate Scholarship</li>
+</ul>
 
 </div>
 
@@ -56,11 +82,24 @@ heading: { ko: "소개", en: "About Me", zh: "关于我" }
   <ul><li>2025.09 – 2027.08 因服兵役休学</li></ul>
 </div>
 
+<div class="cv-item">
+  <div class="cv-head"><strong>北京大学汇丰商学院</strong> <span class="cv-date">2023 – 2024</span></div>
+  <div class="cv-sub">国际金融</div>
+  <ul><li>在北京大学汇丰商学院深圳校区（中国）与牛津校区（英国）以英语授课的一年制跨学科项目</li></ul>
+</div>
+
 ## 工作经历
 
 <div class="cv-item">
   <div class="cv-head"><strong>韩国国军防谍司令部</strong> <span class="cv-date">2026.02 – 至今（预计2027.08退伍）</span></div>
   <div class="cv-sub">中文口笔译兵 · 服兵役</div>
 </div>
+
+## 奖项与奖学金
+
+<ul class="cv-list">
+  <li>Bridge Trust 奖学金</li>
+  <li>北京大学汇丰商学院本科生奖学金</li>
+</ul>
 
 </div>
