@@ -1,5 +1,5 @@
 # ── 사이트 기본 설정 ─────────────────────────────
-title: "홍길동"            # 브라우저 탭에 보이는 이름
+title: "오노아"            # 브라우저 탭에 보이는 이름
 description: "에세이, 논문, 레포트를 모아두는 곳"
 url: "https://pepethenoah.github.io"
 baseurl: ""                # 아이디.github.io 저장소면 비워두세요

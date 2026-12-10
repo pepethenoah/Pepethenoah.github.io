@@ -1,32 +1,23 @@
 # ── 메인 화면에 보이는 내 정보 ──────────────────────
-name:    { ko: "홍길동", en: "Gildong Hong", zh: "洪吉童" }
-tagline: { ko: "생각을 글로 정리하는 사람", en: "Thinking out loud, in writing", zh: "用文字整理思考的人" }
+name:    { ko: "오노아", en: "Noah Oh", zh: "吴诺亚" }
+tagline:                       # 한 줄 소개 (비워두면 숨김). 예: { ko: "...", en: "...", zh: "..." }
 
 photo: ""                      # 예: /assets/img/profile.jpg (비워두면 이름 첫 글자)
 cv_pdf: ""                     # 예: /assets/pdf/cv.pdf (비워두면 이력서 링크 숨김)
 
 links:                         # 비워두면 아이콘이 숨겨져요
-  email: "you@example.com"
-  github: "https://github.com/"
+  email: ""
+  github: "https://github.com/pepethenoah"
   linkedin: ""
   scholar: ""
 
 intro:
   ko: |
-    안녕하세요, **홍길동**입니다. 여기에 두세 문장으로 자기소개를 적어 주세요.
-    지금 무엇을 공부하거나 일하고 있는지, 어떤 질문에 관심이 있는지 쓰면 좋아요.
-
-    이 사이트에는 그동안 쓴 [에세이, 논문, 레포트](/topics/)를 모아 두었습니다.
+    안녕하세요, 오노아입니다.
   en: |
-    Hi, I'm **Gildong Hong**. Write a short introduction about yourself here —
-    what you study or work on, and the questions you care about.
-
-    This site collects my [essays, papers, and reports](/topics/).
+    Hi, I'm Noah Oh.
   zh: |
-    你好，我是**洪吉童**。请在这里用两三句话介绍自己，
-    比如你正在学习或从事什么，对哪些问题感兴趣。
-
-    本站收录了我写过的[随笔、论文和报告](/topics/)。
+    你好，我是吴诺亚。
 
 about:
   ko: |

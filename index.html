@@ -5,7 +5,7 @@ wide: true
 {%- assign prof = site.data.profile -%}
 <section class="hero">
   <h1 class="hero-name">{% include t.html v=prof.name %}</h1>
-  <p class="hero-tagline">{% include t.html v=prof.tagline %}</p>
+  {% if prof.tagline %}<p class="hero-tagline">{% include t.html v=prof.tagline %}</p>{% else %}<div class="hero-gap"></div>{% endif %}
 
   <div class="hero-body">
     <div class="hero-side">

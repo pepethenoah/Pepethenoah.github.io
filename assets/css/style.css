@@ -307,3 +307,4 @@ mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; }
 html[data-lang="ko"] .label, html[data-lang="zh"] .label,
 html[data-lang="ko"] .index-label, html[data-lang="zh"] .index-label,
 html[data-lang="ko"] .abstract h2, html[data-lang="zh"] .abstract h2 { letter-spacing: .06em; font-size: .9rem; }
+.hero-gap { height: 2.2rem; }
