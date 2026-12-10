@@ -75,9 +75,9 @@ heading: { ko: "소개", en: "About Me", zh: "关于我" }
 </div>
 
 <div class="cv-item">
-  <div class="cv-head"><strong>International Organization Talent Office (PKUIO), Peking University</strong> <span class="cv-date">Spring 2023</span></div>
-  <div class="cv-sub">Intern · International Career Development Secretariat, Student Career Center</div>
-  <div class="cv-sub">Supports students pursuing careers at the UN and other international organizations through job listings, lectures and agency visits</div>
+  <div class="cv-head"><strong>Peking University International Organization Talents Office (PKUIO)</strong> <span class="cv-date">Spring 2023</span></div>
+  <div class="cv-sub">Intern · International Career Development Secretariat, Peking University Student Career Center</div>
+  <div class="cv-sub">Career platform for PKU students pursuing international organizations such as the UN: job and internship listings, lectures and agency visits</div>
   <ul>
     <li>Researched job openings at international organizations and shared them with students</li>
     <li>Organized office documents and supported day-to-day administration</li>
@@ -119,8 +119,8 @@ heading: { ko: "소개", en: "About Me", zh: "关于我" }
 
 <div class="cv-item">
   <div class="cv-head"><strong>北京大学国际组织人才办公室（PKUIO）</strong> <span class="cv-date">2023年春季学期</span></div>
-  <div class="cv-sub">实习生 · 学生就业指导服务中心国际职业发展秘书处</div>
-  <div class="cv-sub">为有志于进入联合国等国际组织的在校生提供招聘信息、专题讲座及机构参访项目</div>
+  <div class="cv-sub">实习生 · 北京大学学生就业指导服务中心国际职业发展秘书处</div>
+  <div class="cv-sub">面向北大学子的国际组织职业发展信息平台，提供招聘实习信息、活动讲座及参访实践机会</div>
   <ul>
     <li>搜集国际组织招聘信息并向学生推送</li>
     <li>整理办公室文件，协助日常行政工作</li>
