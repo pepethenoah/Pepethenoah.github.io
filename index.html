@@ -30,11 +30,13 @@ wide: true
   </div>
 </section>
 
-<div class="two-col">
+{%- if prof.news.size > 0 %}{% assign has_news = true %}{% else %}{% assign has_news = false %}{% endif %}
+<div class="{% if has_news %}two-col{% else %}one-col{% endif %}">
   <section>
     <h2 class="label">{% include t.html v=site.data.i18n.about %}</h2>
     <div class="prose small">{% include tb.html v=prof.about %}</div>
   </section>
+  {% if has_news %}
   <section>
     <h2 class="label">{% include t.html v=site.data.i18n.news %}
       {% if prof.news.size > 4 %}<button class="more-btn" id="news-more" aria-expanded="false"><span class="when-closed">{% include t.html v=site.data.i18n.more %}</span><span class="when-open">{% include t.html v=site.data.i18n.less %}</span> <span class="chev">⌄</span></button>{% endif %}
@@ -45,6 +47,7 @@ wide: true
       {% endfor %}
     </ul>
   </section>
+  {% endif %}
 </div>
 
 <section class="recent">

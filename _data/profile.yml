@@ -34,14 +34,8 @@ about:
 
     详见[关于我](/about/)页面。
 
-news:                          # 위에서부터 최신순. 처음 4개만 보이고 나머지는 '더 보기'
-  - date: "2026.12"
-    text: { ko: "개인 웹사이트를 열었습니다", en: "Launched this website", zh: "开设了个人网站" }
-  - date: "2026.11"
-    text: { ko: "에세이 「글쓰기에 관하여」를 올렸습니다", en: "Posted the essay “On Writing”", zh: "发布随笔《论写作》" }
-  - date: "2026.09"
-    text: { ko: "샘플 논문을 공개했습니다", en: "Published a sample paper", zh: "发表了一篇示例论文" }
-  - date: "2026.06"
-    text: { ko: "학기 레포트를 정리해 올렸습니다", en: "Uploaded a term report", zh: "上传了学期报告" }
-  - date: "2026.03"
-    text: { ko: "새 학기를 시작했습니다", en: "Started a new semester", zh: "开始了新学期" }
+news: []
+# 소식란을 다시 쓰고 싶으면 위 줄을 지우고 아래처럼 적어요 (위에서부터 최신순, 처음 4개만 보이고 나머지는 '더 보기')
+# news:
+#   - date: "2026.12"
+#     text: { ko: "개인 웹사이트를 열었습니다", en: "Launched this website", zh: "开设了个人网站" }
