@@ -31,8 +31,9 @@ heading: { ko: "소개", en: "About Me", zh: "关于我" }
 </div>
 
 <div class="cv-item">
-  <div class="cv-head"><strong>북경대학교 PKUIO</strong> <span class="cv-date">2023년 봄학기</span></div>
-  <div class="cv-sub">인턴 · 국제기구 관련 업무를 담당하는 학내 사무실</div>
+  <div class="cv-head"><strong>북경대학교 국제기구 인재 사무소 (PKUIO)</strong> <span class="cv-date">2023년 봄학기</span></div>
+  <div class="cv-sub">인턴 · 학생취업지도서비스센터 국제직업발전비서처</div>
+  <div class="cv-sub">UN 등 국제기구 진출을 희망하는 재학생에게 채용 정보, 특강, 기관 방문 프로그램을 제공하는 기관</div>
   <ul>
     <li>국제기구 채용 정보를 조사해 학생들에게 안내</li>
     <li>사무실 문서 정리 및 행정 업무 지원</li>
@@ -74,8 +75,9 @@ heading: { ko: "소개", en: "About Me", zh: "关于我" }
 </div>
 
 <div class="cv-item">
-  <div class="cv-head"><strong>PKUIO, Peking University</strong> <span class="cv-date">Spring 2023</span></div>
-  <div class="cv-sub">Intern · University office for international organization affairs</div>
+  <div class="cv-head"><strong>International Organization Talent Office (PKUIO), Peking University</strong> <span class="cv-date">Spring 2023</span></div>
+  <div class="cv-sub">Intern · International Career Development Secretariat, Student Career Center</div>
+  <div class="cv-sub">Supports students pursuing careers at the UN and other international organizations through job listings, lectures and agency visits</div>
   <ul>
     <li>Researched job openings at international organizations and shared them with students</li>
     <li>Organized office documents and supported day-to-day administration</li>
@@ -116,8 +118,9 @@ heading: { ko: "소개", en: "About Me", zh: "关于我" }
 </div>
 
 <div class="cv-item">
-  <div class="cv-head"><strong>北京大学 PKUIO</strong> <span class="cv-date">2023年春季学期</span></div>
-  <div class="cv-sub">实习生 · 负责国际组织相关事务的校内办公室</div>
+  <div class="cv-head"><strong>北京大学国际组织人才办公室（PKUIO）</strong> <span class="cv-date">2023年春季学期</span></div>
+  <div class="cv-sub">实习生 · 学生就业指导服务中心国际职业发展秘书处</div>
+  <div class="cv-sub">为有志于进入联合国等国际组织的在校生提供招聘信息、专题讲座及机构参访项目</div>
   <ul>
     <li>搜集国际组织招聘信息并向学生推送</li>
     <li>整理办公室文件，协助日常行政工作</li>
