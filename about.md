@@ -39,7 +39,8 @@ heading: { ko: "소개", en: "About Me", zh: "关于我" }
 ## Experience
 
 <div class="cv-item">
-  <div class="cv-head"><strong>Defense Counterintelligence Command, ROK Armed Forces</strong> <span class="cv-date">Feb 2026 – present</span></div>
+  <div class="cv-head"><strong>Defense Counterintelligence Agency</strong> <span class="cv-date">Feb 2026 – present</span></div>
+  <div class="cv-sub">Formerly Defense Counterintelligence Command · ROK Armed Forces</div>
   <div class="cv-sub">Chinese Interpreter / Translator · Military service (until Aug 2027)</div>
 </div>
 
