@@ -4,9 +4,47 @@ title: All writing
 permalink: /archive/
 heading: { ko: "전체 글", en: "All writing", zh: "全部文章" }
 ---
+{%- comment -%}
+  사이트 글(_posts)과 Substack 글(_data/substack.json)을 날짜순으로 합쳐서 보여줘요.
+  각 항목을 "날짜|종류|번호" 문자열로 만들어 정렬한 뒤 차례로 그려요.
+{%- endcomment -%}
 {%- assign originals = site.posts | where_exp: "p", "p.translation != true" -%}
-{%- assign years = originals | group_by_exp: "p", "p.date | date: '%Y'" -%}
-{% for y in years %}
-<h2 class="year">{{ y.name }}</h2>
-{% include post-list.html posts=y.items %}
-{% endfor %}
+{%- assign ss = site.data.substack -%}
+{%- capture keys -%}
+{%- for p in originals -%}{{ p.date | date: "%Y-%m-%d" }}|p|{{ forloop.index0 }};{%- endfor -%}
+{%- for s in ss -%}{{ s.date }}|s|{{ forloop.index0 }};{%- endfor -%}
+{%- endcapture -%}
+{%- assign keys = keys | split: ";" | sort | reverse -%}
+
+{% if ss.size > 0 %}<p class="muted archive-note">{% include t.html v=site.data.i18n.substack_intro %}</p>{% endif %}
+
+{%- assign year = "" -%}
+{%- for k in keys -%}
+  {%- assign parts = k | split: "|" -%}
+  {%- assign y = parts[0] | slice: 0, 4 -%}
+  {%- assign i = parts[2] | plus: 0 -%}
+  {%- if y != year -%}
+    {%- unless year == "" %}</ul>{% endunless %}
+<h2 class="year">{{ y }}</h2>
+<ul class="post-list">
+    {%- assign year = y -%}
+  {%- endif -%}
+  {%- if parts[1] == "p" -%}
+    {%- assign p = originals[i] -%}
+    {%- if p.ref -%}
+      {%- assign fam = site.posts | where: "ref", p.ref -%}
+      {%- for q in fam %}{% include post-item.html p=q %}{% endfor -%}
+    {%- else -%}
+      {% include post-item.html p=p %}
+    {%- endif -%}
+  {%- else -%}
+    {%- assign s = ss[i] %}
+<li class="post-item">
+  <time datetime="{{ s.date }}">{{ s.date | replace: "-", "." }}</time>
+  <span class="post-item-main"><a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.title }}</a> <span class="badge">Substack ↗</span></span>
+</li>
+  {%- endif -%}
+{%- endfor -%}
+{%- unless year == "" %}</ul>{% endunless %}
+
+{% if keys.size == 0 %}<p class="muted">{% include t.html v=site.data.i18n.no_posts %}</p>{% endif %}
