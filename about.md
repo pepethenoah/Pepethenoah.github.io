@@ -33,6 +33,11 @@ heading: { ko: "소개", en: "About Me", zh: "关于我" }
 <div class="cv-item">
   <div class="cv-head"><strong>북경대학교 PKUIO</strong> <span class="cv-date">2023년 봄학기</span></div>
   <div class="cv-sub">인턴 · 국제기구 관련 업무를 담당하는 학내 사무실</div>
+  <ul>
+    <li>국제기구 채용 정보를 조사해 학생들에게 안내</li>
+    <li>사무실 문서 정리 및 행정 업무 지원</li>
+    <li>교내 행사 운영 지원</li>
+  </ul>
 </div>
 
 ## 수상 및 장학금
@@ -71,6 +76,11 @@ heading: { ko: "소개", en: "About Me", zh: "关于我" }
 <div class="cv-item">
   <div class="cv-head"><strong>PKUIO, Peking University</strong> <span class="cv-date">Spring 2023</span></div>
   <div class="cv-sub">Intern · University office for international organization affairs</div>
+  <ul>
+    <li>Researched job openings at international organizations and shared them with students</li>
+    <li>Organized office documents and supported day-to-day administration</li>
+    <li>Assisted with on-campus events</li>
+  </ul>
 </div>
 
 ## Awards and Scholarships
@@ -108,6 +118,11 @@ heading: { ko: "소개", en: "About Me", zh: "关于我" }
 <div class="cv-item">
   <div class="cv-head"><strong>北京大学 PKUIO</strong> <span class="cv-date">2023年春季学期</span></div>
   <div class="cv-sub">实习生 · 负责国际组织相关事务的校内办公室</div>
+  <ul>
+    <li>搜集国际组织招聘信息并向学生推送</li>
+    <li>整理办公室文件，协助日常行政工作</li>
+    <li>协助举办校内活动</li>
+  </ul>
 </div>
 
 ## 奖项与奖学金
