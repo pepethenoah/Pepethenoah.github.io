@@ -12,13 +12,13 @@ heading: { ko: "소개", en: "About Me", zh: "关于我" }
 ## 학력
 
 <div class="cv-item">
-  <div class="cv-head"><strong>북경대학교</strong> <span class="cv-date">2022 – 2028 (졸업 예정)</span></div>
+  <div class="cv-head"><strong>베이징대학교</strong> <span class="cv-date">2022 – 2028 (졸업 예정)</span></div>
   <div class="cv-sub">원배학원(元培学院) · 국제관계학원</div>
   <ul><li>2025.09 – 2027.08 병역으로 휴학</li></ul>
 </div>
 
 <div class="cv-item">
-  <div class="cv-head"><strong>북경대학교 HSBC 경영대학원</strong> <span class="cv-date">2023 – 2024</span></div>
+  <div class="cv-head"><strong>베이징대학교 HSBC 경영대학원</strong> <span class="cv-date">2023 – 2024</span></div>
   <div class="cv-sub">국제금융</div>
   <ul><li>선전(중국)과 옥스퍼드(영국)에서 영어로 진행되는 1년 과정의 융합 프로그램</li></ul>
 </div>
@@ -31,7 +31,7 @@ heading: { ko: "소개", en: "About Me", zh: "关于我" }
 </div>
 
 <div class="cv-item">
-  <div class="cv-head"><strong>북경대학교 국제기구 인재 사무소 (PKUIO)</strong> <span class="cv-date">2023년 봄학기</span></div>
+  <div class="cv-head"><strong>베이징대학교 국제기구 인재 사무소 (PKUIO)</strong> <span class="cv-date">2023년 봄학기</span></div>
   <div class="cv-sub">인턴 · 학생취업지도서비스센터 국제직업발전비서처</div>
   <div class="cv-sub">UN 등 국제기구 진출을 희망하는 재학생에게 채용 정보, 특강, 기관 방문 프로그램을 제공하는 기관</div>
   <ul>
@@ -45,7 +45,7 @@ heading: { ko: "소개", en: "About Me", zh: "关于我" }
 
 <ul class="cv-list">
   <li>Bridge Trust 장학금</li>
-  <li>북경대학교 HSBC 경영대학원(PHBS) 학부 장학금</li>
+  <li>베이징대학교 HSBC 경영대학원(PHBS) 학부 장학금</li>
 </ul>
 
 </div>
