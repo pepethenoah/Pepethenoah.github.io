@@ -30,6 +30,11 @@ heading: { ko: "소개", en: "About Me", zh: "关于我" }
   <div class="cv-sub">중국어 통·번역병 · 군 복무</div>
 </div>
 
+<div class="cv-item">
+  <div class="cv-head"><strong>북경대학교 PKUIO</strong> <span class="cv-date">2023년 봄학기</span></div>
+  <div class="cv-sub">인턴 · 국제기구 관련 업무를 담당하는 학내 사무실</div>
+</div>
+
 ## 수상 및 장학금
 
 <ul class="cv-list">
@@ -63,6 +68,11 @@ heading: { ko: "소개", en: "About Me", zh: "关于我" }
   <div class="cv-sub">Chinese Interpreter / Translator · Military service (until Aug 2027)</div>
 </div>
 
+<div class="cv-item">
+  <div class="cv-head"><strong>PKUIO, Peking University</strong> <span class="cv-date">Spring 2023</span></div>
+  <div class="cv-sub">Intern · University office for international organization affairs</div>
+</div>
+
 ## Awards and Scholarships
 
 <ul class="cv-list">
@@ -93,6 +103,11 @@ heading: { ko: "소개", en: "About Me", zh: "关于我" }
 <div class="cv-item">
   <div class="cv-head"><strong>韩国国军防谍司令部</strong> <span class="cv-date">2026.02 – 至今（预计2027.08退伍）</span></div>
   <div class="cv-sub">中文口笔译兵 · 服兵役</div>
+</div>
+
+<div class="cv-item">
+  <div class="cv-head"><strong>北京大学 PKUIO</strong> <span class="cv-date">2023年春季学期</span></div>
+  <div class="cv-sub">实习生 · 负责国际组织相关事务的校内办公室</div>
 </div>
 
 ## 奖项与奖学金
