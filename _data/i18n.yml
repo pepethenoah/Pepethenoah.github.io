@@ -1,7 +1,7 @@
 # 사이트 화면 문구 (한국어 / English / 中文)
 nav_main:     { ko: "메인",          en: "Main",            zh: "首页" }
 nav_about:    { ko: "소개",          en: "About Me",        zh: "关于我" }
-nav_writing:  { ko: "글",            en: "Writing",         zh: "文章" }
+nav_writing:  { ko: "아카이브",      en: "Archive",         zh: "文库" }
 nav_dates:    { ko: "전체 글",       en: "All writing",     zh: "全部文章" }
 nav_topics:   { ko: "주제별",        en: "By topic",        zh: "按主题" }
 search:       { ko: "검색",          en: "Search",          zh: "搜索" }
