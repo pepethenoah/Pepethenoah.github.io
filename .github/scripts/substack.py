@@ -3,7 +3,7 @@
 Runs in GitHub Actions (see .github/workflows/substack.yml).
 Reads the Substack link from _data/profile.yml (links.substack, or substack_feed if set).
 """
-import json, re, sys, urllib.request, xml.etree.ElementTree as ET
+import html, json, re, sys, urllib.request, xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
 
 UA = {"User-Agent": "Mozilla/5.0 (personal-site feed fetcher)"}
@@ -59,9 +59,9 @@ def main():
     root = ET.fromstring(get(url))
     posts = []
     for item in root.iter("item"):
-        title = (item.findtext("title") or "").strip()
+        title = html.unescape(item.findtext("title") or "").strip()
         link = (item.findtext("link") or "").strip()
-        desc = re.sub(r"<[^>]+>", "", item.findtext("description") or "").strip()
+        desc = html.unescape(re.sub(r"<[^>]+>", "", html.unescape(item.findtext("description") or ""))).strip()
         try:
             date = parsedate_to_datetime(item.findtext("pubDate")).strftime("%Y-%m-%d")
         except Exception:
