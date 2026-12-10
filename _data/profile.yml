@@ -1,5 +1,5 @@
 # ── 메인 화면에 보이는 내 정보 ──────────────────────
-name:    { ko: "오노아", en: "Noah Oh", zh: "吴诺亚" }
+name:    { ko: "오노아", en: "Noah Oh", zh: "吴挪亚" }
 tagline:                       # 한 줄 소개 (비워두면 숨김). 예: { ko: "...", en: "...", zh: "..." }
 
 photo: ""                      # 예: /assets/img/profile.jpg (비워두면 이름 첫 글자)
@@ -17,7 +17,7 @@ intro:
   en: |
     Hi, I'm Noah Oh.
   zh: |
-    你好，我是吴诺亚。
+    你好，我是吴挪亚。
 
 about:
   ko: |

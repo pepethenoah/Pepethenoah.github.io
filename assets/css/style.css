@@ -4,7 +4,7 @@
 :root {
   --bg: #f8f6f1;          /* 종이색 배경 */
   --surface: #f1ede5;
-  --text: #2b2622;
+  --text: #1f1b18;
   --muted: #7d7269;
   --line: #e2dbcf;
   --accent: #8a5a3b;      /* 차분한 갈색 포인트 */
@@ -50,6 +50,7 @@ body {
   color: var(--text);
   font-family: var(--font);
   font-size: 18px;
+  font-weight: 500;        /* 한글 본문 두께 (400 = 얇게, 500 = 조금 굵게) */
   line-height: 1.75;
   transition: background-color .25s, color .25s;
 }
