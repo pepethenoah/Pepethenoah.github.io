@@ -356,3 +356,9 @@ html[data-lang="ko"] .page h2, html[data-lang="zh"] .page h2 { letter-spacing: .
 .ss-summary { display: block; color: var(--muted); font-size: .88rem; line-height: 1.55; margin-top: .15rem; }
 .archive-note { margin: -.6rem 0 1.8rem; font-size: .95rem; }
 .cv-list .muted { font-size: .88rem; }
+
+/* 소개 페이지 맨 위 자기소개 */
+.about-intro { margin-bottom: 3rem; padding-bottom: 2rem; border-bottom: 1px solid var(--line); }
+.about-intro p { margin: 0 0 1rem; }
+.link-list { margin: 1.4rem 0 0; padding-left: 1.2rem; font-size: .98rem; }
+.link-list li { padding: .15rem 0; }
