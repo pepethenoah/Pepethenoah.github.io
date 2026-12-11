@@ -11,7 +11,8 @@ heading: { ko: "소개", en: "About Me", zh: "关于我" }
 
 <div class="about-intro">
 <p>안녕하세요, 오노아입니다. 베이징대학교 원배학원에서 국제관계를 공부하고 있으며, 지금은 군 복무로 잠시 휴학 중입니다.</p>
-<p>외교관을 꿈꾸고 있습니다. 국제정치 이론과 정치철학에 관심이 많고, 그 밖에도 최대한 많은 경험을 해 보려고 합니다.</p>
+<p>외교관을 꿈꾸고 있으며, 그 밖에도 최대한 많은 경험을 해 보려고 합니다.</p>
+<p class="interests"><span class="interests-label">관심 분야</span><span class="chip">비교외교정책</span><span class="chip">공공외교</span><span class="chip">게임이론</span></p>
 <ul class="link-list">
   <li><a href="https://substack.com/@nomad4319" target="_blank" rel="noopener">Substack</a>: 일상 메모와 요즘 드는 생각이 올라옵니다.</li>
   <li><a href="https://github.com/pepethenoah" target="_blank" rel="noopener">GitHub</a>: 이 사이트의 소스 코드가 있습니다.</li>
@@ -63,7 +64,8 @@ heading: { ko: "소개", en: "About Me", zh: "关于我" }
 
 <div class="about-intro">
 <p>Hi, I'm Noah Oh. I study international relations at Yuanpei College, Peking University, and am currently on leave for military service in Korea.</p>
-<p>I hope to become a diplomat. I'm especially interested in international relations theory and political philosophy, and I try to gain as many different experiences as I can along the way.</p>
+<p>I hope to become a diplomat, and I try to gain as many different experiences as I can along the way.</p>
+<p class="interests"><span class="interests-label">Interests</span><span class="chip">Comparative Foreign Policy</span><span class="chip">Public Diplomacy</span><span class="chip">Game Theory</span></p>
 <ul class="link-list">
   <li><a href="https://substack.com/@nomad4319" target="_blank" rel="noopener">Substack</a>: daily notes and recent thoughts.</li>
   <li><a href="https://github.com/pepethenoah" target="_blank" rel="noopener">GitHub</a>: source code for this site.</li>
@@ -116,7 +118,8 @@ heading: { ko: "소개", en: "About Me", zh: "关于我" }
 
 <div class="about-intro">
 <p>你好，我是吴挪亚。目前就读于北京大学元培学院，学习国际关系，现因在韩国服兵役暂时休学。</p>
-<p>我希望成为一名外交官。我对国际关系理论和政治哲学很感兴趣，也希望尽可能多地积累不同的经历。</p>
+<p>我希望成为一名外交官，也希望尽可能多地积累不同的经历。</p>
+<p class="interests"><span class="interests-label">研究兴趣</span><span class="chip">比较外交政策</span><span class="chip">公共外交</span><span class="chip">博弈论</span></p>
 <ul class="link-list">
   <li><a href="https://substack.com/@nomad4319" target="_blank" rel="noopener">Substack</a>：日常随笔与近期思考。</li>
   <li><a href="https://github.com/pepethenoah" target="_blank" rel="noopener">GitHub</a>：本站的源代码。</li>

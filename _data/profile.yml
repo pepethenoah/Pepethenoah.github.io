@@ -3,7 +3,7 @@ name:    { ko: "오노아", en: "Noah Oh", zh: "吴挪亚" }
 tagline: "Opening the black box of foreign policy"   # 이름 아래 한 줄 (모든 언어에서 그대로). 비워두면 숨김
 tagline_sub: "How states decide, and how they speak"  # 그 아래 작은 줄. 비워두면 숨김
 
-photo: ""                      # 예: /assets/img/profile.jpg (비워두면 이름 첫 글자)
+photo: ""                      # 예: /assets/img/profile.jpg (비워두면 사진 원이 숨겨져요)
 substack_feed: "https://nomad4319.substack.com/feed"   # Substack 글 목록 주소
 show_recent: false            # true 로 바꾸면 메인에 최근 글 목록이 보여요
 cv_pdf: ""                     # 예: /assets/pdf/cv.pdf (비워두면 이력서 링크 숨김)

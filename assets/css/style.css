@@ -370,3 +370,9 @@ html[data-lang="ko"] .page h2, html[data-lang="zh"] .page h2 { letter-spacing: .
 .home-simple .hero-gap { display: block; height: 2.6rem; }
 .hero-tagline { line-height: 1.4; }
 @media (max-width: 680px) { .hero-tagline { font-size: 1.12rem; } .hero-tagline-sub { font-size: .9rem; } }
+
+/* 관심 분야 칩 */
+.interests { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem; margin: 1.2rem 0 0 !important; }
+.interests-label { font-size: .82rem; letter-spacing: .18em; text-transform: uppercase; color: var(--accent); font-weight: 600; margin-right: .4rem; }
+html[data-lang="ko"] .interests-label, html[data-lang="zh"] .interests-label { letter-spacing: .06em; font-size: .9rem; }
+.chip { font-size: .88rem; padding: .1rem .75rem; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }

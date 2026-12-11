@@ -11,13 +11,9 @@ wide: true
 
   <div class="hero-body">
     <div class="hero-side">
-      <div class="avatar">
-        {%- if prof.photo != "" and prof.photo -%}
-        <img src="{{ prof.photo | relative_url }}" alt="">
-        {%- else -%}
-        <span data-l="ko">{{ prof.name.ko | slice: 0 }}</span><span data-l="en">{{ prof.name.en | slice: 0 }}</span><span data-l="zh">{{ prof.name.zh | slice: 0 }}</span>
-        {%- endif -%}
-      </div>
+      {%- if prof.photo and prof.photo != "" %}
+      <div class="avatar"><img src="{{ prof.photo | relative_url }}" alt=""></div>
+      {%- endif %}
       {% if prof.cv_pdf != "" and prof.cv_pdf %}<a class="cv-link" href="{{ prof.cv_pdf | relative_url }}" target="_blank" rel="noopener">{% include t.html v=site.data.i18n.cv %}</a>{% endif %}
       <div class="social">
         {% if prof.links.scholar != "" and prof.links.scholar %}<a href="{{ prof.links.scholar }}" aria-label="Google Scholar">{% include icons.html name="scholar" %}</a>{% endif %}
