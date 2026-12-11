@@ -362,3 +362,11 @@ html[data-lang="ko"] .page h2, html[data-lang="zh"] .page h2 { letter-spacing: .
 .about-intro p { margin: 0 0 1rem; }
 .link-list { margin: 1.4rem 0 0; padding-left: 1.2rem; font-size: .98rem; }
 .link-list li { padding: .15rem 0; }
+
+/* 메인 이름 아래 표어 (영어 그대로, LaTeX 느낌의 이탤릭) */
+.hero-tagline { font-family: var(--latin), serif; font-size: 1.3rem; color: var(--text); margin: 0; letter-spacing: .01em; }
+.hero-tagline-sub { font-family: var(--latin), serif; font-size: .98rem; color: var(--muted); margin: .35rem 0 0; letter-spacing: .03em; }
+.home-simple .hero-name { margin-bottom: .8rem; }
+.home-simple .hero-gap { display: block; height: 2.6rem; }
+.hero-tagline { line-height: 1.4; }
+@media (max-width: 680px) { .hero-tagline { font-size: 1.12rem; } .hero-tagline-sub { font-size: .9rem; } }
