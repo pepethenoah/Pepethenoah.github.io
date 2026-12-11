@@ -44,7 +44,6 @@ heading: { ko: "소개", en: "About Me", zh: "关于我" }
 ## 수상 및 장학금
 
 <ul class="cv-list">
-  <li>Bridge Trust 장학금</li>
   <li>베이징대학교 HSBC 경영대학원(PHBS) 학부 장학금</li>
 </ul>
 
@@ -88,7 +87,6 @@ heading: { ko: "소개", en: "About Me", zh: "关于我" }
 ## Awards and Scholarships
 
 <ul class="cv-list">
-  <li>Bridge Trust Scholarship</li>
   <li>PHBS Undergraduate Scholarship</li>
 </ul>
 
@@ -131,7 +129,6 @@ heading: { ko: "소개", en: "About Me", zh: "关于我" }
 ## 奖项与奖学金
 
 <ul class="cv-list">
-  <li>Bridge Trust 奖学金</li>
   <li>北京大学汇丰商学院本科生奖学金</li>
 </ul>
 
