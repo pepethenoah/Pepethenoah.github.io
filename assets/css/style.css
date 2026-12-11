@@ -355,3 +355,4 @@ html[data-lang="ko"] .page h2, html[data-lang="zh"] .page h2 { letter-spacing: .
 .side-nav .ext { font-size: .8em; opacity: .6; margin-left: .15rem; }
 .ss-summary { display: block; color: var(--muted); font-size: .88rem; line-height: 1.55; margin-top: .15rem; }
 .archive-note { margin: -.6rem 0 1.8rem; font-size: .95rem; }
+.cv-list .muted { font-size: .88rem; }

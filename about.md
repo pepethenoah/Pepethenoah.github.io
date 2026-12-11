@@ -44,7 +44,7 @@ heading: { ko: "소개", en: "About Me", zh: "关于我" }
 ## 수상 및 장학금
 
 <ul class="cv-list">
-  <li>베이징대학교 우수 과목논문상 (정치철학 분야), 2024 – 2025 학년도</li>
+  <li>베이징대학교 우수 과목논문상 (정치철학 분야), 2024 – 2025 학년도<br><span class="muted">수강생 50~60명 중 1명 선정</span></li>
   <li>베이징대학교 HSBC 경영대학원(PHBS) 학부 장학금</li>
 </ul>
 
@@ -88,7 +88,7 @@ heading: { ko: "소개", en: "About Me", zh: "关于我" }
 ## Awards and Scholarships
 
 <ul class="cv-list">
-  <li>Outstanding Course Paper Award (Political Philosophy), Peking University, 2024 – 2025</li>
+  <li>Outstanding Course Paper Award (Political Philosophy), Peking University, 2024 – 2025<br><span class="muted">Selected as the top paper in a class of 50–60 students</span></li>
   <li>PHBS Undergraduate Scholarship</li>
 </ul>
 
@@ -131,7 +131,7 @@ heading: { ko: "소개", en: "About Me", zh: "关于我" }
 ## 奖项与奖学金
 
 <ul class="cv-list">
-  <li>北京大学优秀课程论文奖（政治哲学方向），2024 – 2025 学年</li>
+  <li>北京大学优秀课程论文奖（政治哲学方向），2024 – 2025 学年<br><span class="muted">每班 50–60 名学生中评选 1 名</span></li>
   <li>北京大学汇丰商学院本科生奖学金</li>
 </ul>
 
