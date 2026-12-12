@@ -401,3 +401,13 @@ html[data-theme="dark"] .band .plate { background: var(--surface); }
 .has-band .hero-body { opacity: 0; transform: translateY(10px); transition: opacity 1s ease, transform 1s ease; }
 .has-band.signal-done .hero-body { opacity: 1; transform: none; }
 @media (max-width: 680px) { .band { height: 440px; margin-top: -2rem; } }
+
+/* 휴대폰에서 PC 화면 / 모바일 화면 전환 (사이드바 아래) */
+.view-toggle { display: none; width: 100%; text-align: left; padding: .62rem 1.6rem; background: none; border: 0; border-bottom: 1px solid var(--side-line);
+  color: var(--side-text); font: inherit; font-size: .88rem; opacity: .8; cursor: pointer; }
+.view-toggle::before { content: "▭ "; opacity: .7; }
+.view-toggle .when-desktop, html.desktop-view .view-toggle .when-mobile { display: none; }
+html.desktop-view .view-toggle .when-desktop { display: inline; }
+@media (max-width: 680px) { .view-toggle { display: block; } }
+html.desktop-view .view-toggle { display: block; font-size: 1.1rem; }
+html.desktop-view .home-simple .hero { min-height: 0; }   /* 세로로 긴 폰 화면에서 가운데 정렬로 생기는 빈칸 없애기 */

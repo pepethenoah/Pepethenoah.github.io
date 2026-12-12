@@ -2,13 +2,19 @@
 <html lang="ko" data-lang="ko" data-theme="light">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" id="viewport" content="width=device-width, initial-scale=1">
   <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
   <meta name="description" content="{{ page.excerpt | default: site.description | strip_html | strip_newlines | truncate: 160 }}">
   <script>
     /* 언어·테마·사이드바 상태를 화면이 그려지기 전에 적용 (깜빡임 방지) */
     (function () {
       var d = document.documentElement, s = localStorage;
+      // 휴대폰에서 'PC 화면으로 보기'를 골랐으면 화면 폭을 PC처럼
+      if (s.getItem('view') === 'desktop') {
+        var sw = Math.min(screen.width, screen.height) || 400;
+        document.getElementById('viewport').setAttribute('content', 'width=1280, initial-scale=' + (sw / 1280).toFixed(3));
+        d.classList.add('desktop-view');
+      }
       var lang = s.getItem('lang');
       if (!lang) {
         var n = (navigator.language || '').toLowerCase();
@@ -54,6 +60,9 @@
       <a href="{{ site.data.profile.links.substack }}" target="_blank" rel="noopener">Substack <span class="ext">↗</span></a>
       {%- endif %}
     </nav>
+    <button class="view-toggle" id="view-btn" type="button">
+      <span class="when-mobile">{% include t.html v=site.data.i18n.view_desktop %}</span><span class="when-desktop">{% include t.html v=site.data.i18n.view_mobile %}</span>
+    </button>
     <p class="side-foot">© {{ site.time | date: "%Y" }} {% include t.html v=site.data.profile.name %}.<br>{% include t.html v=site.data.i18n.rights %}</p>
   </aside>
   <div class="backdrop" id="backdrop"></div>

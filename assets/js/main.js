@@ -143,3 +143,16 @@
 
   applyLang();
 })();
+
+/* 휴대폰에서 PC 화면 ↔ 모바일 화면 */
+(function () {
+  var btn = document.getElementById('view-btn');
+  if (!btn) return;
+  btn.addEventListener('click', function () {
+    try {
+      if (localStorage.getItem('view') === 'desktop') localStorage.removeItem('view');
+      else localStorage.setItem('view', 'desktop');
+    } catch (e) {}
+    location.reload();
+  });
+})();
