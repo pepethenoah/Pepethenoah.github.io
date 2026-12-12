@@ -7,7 +7,13 @@ wide: true
 <div class="{% if simple %}home-simple{% endif %}">
 <section class="hero">
   <h1 class="hero-name">{% include t.html v=prof.name %}</h1>
+  {% if simple and prof.tagline %}
+  <div class="band" id="globe"><canvas></canvas>
+    <div class="slot"><div class="plate"><p class="hero-tagline" lang="en">{% include t.html v=prof.tagline %}</p>{% if prof.tagline_sub %}<p class="hero-tagline-sub" lang="en">{% include t.html v=prof.tagline_sub %}</p>{% endif %}</div></div>
+  </div>
+  {% else %}
   {% if prof.tagline %}<p class="hero-tagline" lang="en">{% include t.html v=prof.tagline %}</p>{% if prof.tagline_sub %}<p class="hero-tagline-sub" lang="en">{% include t.html v=prof.tagline_sub %}</p>{% endif %}<div class="hero-gap"></div>{% else %}<div class="hero-gap"></div>{% endif %}
+  {% endif %}
 
   <div class="hero-body">
     <div class="hero-side">
@@ -62,3 +68,7 @@ wide: true
 </section>
 {% endif %}
 </div>
+{% if simple and prof.tagline %}
+<script src="{{ '/assets/js/land-dots.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/globe.js' | relative_url }}"></script>
+{% endif %}

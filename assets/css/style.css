@@ -385,3 +385,19 @@ html[data-lang="ko"] .interests-label, html[data-lang="zh"] .interests-label { l
   .home-simple .hero-tagline { font-size: 2rem; }
   .home-simple .hero-tagline-sub { font-size: .95rem; }
 }
+
+/* 메인 인트로: 지구본 → 세계지도 → 상자 뒷벽에 끼워진 표어 (assets/js/globe.js) */
+.shell { container-type: inline-size; }
+.band { position: relative; width: 100cqw; margin: -1.5rem 0 2.6rem calc(50% - 50cqw); height: 460px; overflow: hidden; cursor: pointer; background: #ece4d7; }
+html[data-theme="dark"] .band { background: #1c1916; }
+.band canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.band .slot { position: absolute; overflow: hidden; }
+.band .plate { position: absolute; inset: 0; background: #f6f2ea; box-shadow: inset 0 0 0 1.6px var(--text); padding: clamp(1.1rem, 3.5vw, 2.4rem); display: flex; flex-direction: column; justify-content: center; text-align: left;
+  transform: translateY(102%); transition: transform 1.2s cubic-bezier(.2,.8,.2,1); }
+html[data-theme="dark"] .band .plate { background: var(--surface); }
+.band.open .plate { transform: none; }
+.band .plate .hero-tagline { font-family: var(--latin), serif; font-style: normal; font-weight: 700; font-size: clamp(1.45rem, 2.7vw, 2.4rem); line-height: 1.14; margin: 0; max-width: 20ch; letter-spacing: -.01em; }
+.band .plate .hero-tagline-sub { margin: .9rem 0 0; font-size: clamp(.9rem, 1.6vw, 1.1rem); }
+.has-band .hero-body { opacity: 0; transform: translateY(10px); transition: opacity 1s ease, transform 1s ease; }
+.has-band.signal-done .hero-body { opacity: 1; transform: none; }
+@media (max-width: 680px) { .band { height: 440px; margin-top: -2rem; } }
