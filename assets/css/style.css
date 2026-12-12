@@ -411,3 +411,4 @@ html.desktop-view .view-toggle .when-desktop { display: inline; }
 @media (max-width: 680px) { .view-toggle { display: block; } }
 html.desktop-view .view-toggle { display: block; font-size: 1.1rem; }
 html.desktop-view .home-simple .hero { min-height: 0; }   /* 세로로 긴 폰 화면에서 가운데 정렬로 생기는 빈칸 없애기 */
+@media (max-height: 560px) { .band { height: clamp(280px, calc(100svh - 110px), 460px); } }   /* 가로로 눕힌 폰처럼 낮은 화면 */

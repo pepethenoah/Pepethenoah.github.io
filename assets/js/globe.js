@@ -23,7 +23,7 @@
             pin0: 6900, pin1: 7400, bold0: 6800, bold1: 7600, deep0: 7400, deep1: 8600, card: 8300, done: 9500 };
 
   var dots = window.LAND_DOTS || [];
-  var W, H, R, M, O, Bend, start = null, opened = false, finished = false, popped = [];
+  var STEP = 20, W, H, R, M, O, Bend, start = null, opened = false, finished = false, popped = [];
 
   function resize() {
     var dpr = Math.min(window.devicePixelRatio || 1, 2);
@@ -31,9 +31,13 @@
     var mw = Math.max(W, H * 2);                                   // 지도가 판을 꽉 채움 (2:1, 넘치는 곳은 잘림)
     M = { w: mw, h: mw / 2, x: (W - mw) / 2, y: (H - mw / 2) / 2 };
     // 상자 입구: 판 가운데, 격자선에 딱 맞춘 사각형
-    var gx = M.w / 18, gy = M.h / 9, mob = W < 520;
+    // 격자 간격: 판 높이의 1/6쯤이 되도록 20°·15°·10° 중에서 고름 (아주 넓은 화면 대비)
+    STEP = [20, 15, 10].reduce(function (best, d) { return Math.abs(M.w * d / 360 - H / 6) < Math.abs(M.w * best / 360 - H / 6) ? d : best; }, 20);
+    var gx = M.w * STEP / 360, gy = gx, mob = W < 520;
     var x1 = M.x + Math.ceil((W * (mob ? .06 : .17) - M.x) / gx) * gx, x2 = M.x + Math.floor((W * (mob ? .94 : .83) - M.x) / gx) * gx;
     var y1 = M.y + Math.ceil((H * (mob ? .1 : .12) - M.y) / gy) * gy, y2 = M.y + Math.floor((H * (mob ? .9 : .88) - M.y) / gy) * gy;
+    while (y2 - y1 < gy * 2.5 && (y1 - gy > 0 || y2 + gy < H)) { if (y1 - gy > 0) y1 -= gy; if (y2 - y1 < gy * 2.5 && y2 + gy < H) y2 += gy; }
+    while (x2 - x1 < gx * 3 && (x1 - gx > 0 || x2 + gx < W)) { if (x1 - gx > 0) x1 -= gx; if (x2 + gx < W) x2 += gx; }
     O = { x: x1, y: y1, w: x2 - x1, h: y2 - y1 };
     Bend = inner(1);
     slot.style.left = Bend.x + 'px'; slot.style.top = Bend.y + 'px';
@@ -98,11 +102,11 @@
     ctx.strokeStyle = ink; ctx.lineWidth = mix(1, 1.6, bold); ctx.globalAlpha = gA;
     if (deep <= 0) {
       ctx.beginPath();
-      for (var L = -160; L <= 160; L += 20) {
+      for (var L = -180 + STEP; L <= 180 - STEP; L += STEP) {
         var lr = spin < 1 ? rel(HOME + L, lam0) : L;
         line(function (u) { return [lr, mix(-90, 90, u)]; }, phi0, f, k);
       }
-      for (var P = -70; P <= 70; P += 20) line(function (u) { return [mix(-180, 180, u), P]; }, phi0, f, k);
+      for (var P = -90 + STEP; P <= 90 - STEP; P += STEP) line(function (u) { return [mix(-180, 180, u), P]; }, phi0, f, k);
       ctx.stroke();
     } else drawBox(deep);
     ctx.globalAlpha = 1; ctx.lineWidth = 1;
@@ -124,10 +128,10 @@
 
   // 평평한 격자 + 가운데가 파인 상자
   function drawBox(deep) {
-    var B = inner(deep), gx = M.w / 18, gy = M.h / 9, i, x, y;
+    var B = inner(deep), NX = 360 / STEP, NY = 180 / STEP, gx = M.w / NX, gy = M.h / NY, i, x, y;
     var xs = [], ys = [];
-    for (i = 1; i < 18; i++) xs.push(M.x + i * gx);
-    for (i = 1; i < 9; i++) ys.push(M.y + i * gy);
+    for (i = 1; i < NX; i++) xs.push(M.x + i * gx);
+    for (i = 1; i < NY; i++) ys.push(M.y + i * gy);
     // 상자 밖: 그대로 평평한 격자
     ctx.save(); ctx.beginPath(); ctx.rect(0, 0, W, H); ctx.rect(O.x, O.y, O.w, O.h); ctx.clip('evenodd');
     ctx.beginPath();

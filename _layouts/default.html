@@ -11,8 +11,16 @@
       var d = document.documentElement, s = localStorage;
       // 휴대폰에서 'PC 화면으로 보기'를 골랐으면 화면 폭을 PC처럼
       if (s.getItem('view') === 'desktop') {
-        var sw = Math.min(screen.width, screen.height) || 400;
-        document.getElementById('viewport').setAttribute('content', 'width=1280, initial-scale=' + (sw / 1280).toFixed(3));
+        // 가로/세로 방향에 맞춰 1280px 화면이 폰 너비에 딱 맞게 축소되도록
+        var vp = document.getElementById('viewport'), mq = window.matchMedia('(orientation: landscape)');
+        var fit = function () {
+          var a = screen.width || 400, b = screen.height || 800;
+          var w = mq.matches ? Math.max(a, b) : Math.min(a, b);
+          vp.setAttribute('content', 'width=1280, initial-scale=' + (w / 1280).toFixed(3));
+        };
+        fit();
+        if (mq.addEventListener) mq.addEventListener('change', fit); else if (mq.addListener) mq.addListener(fit);
+        window.addEventListener('orientationchange', function () { setTimeout(fit, 50); });
         d.classList.add('desktop-view');
       }
       var lang = s.getItem('lang');
