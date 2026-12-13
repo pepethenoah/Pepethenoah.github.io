@@ -83,7 +83,7 @@
   document.getElementById('menu-btn').addEventListener('click', function () { toggleSidebar(); });
   document.getElementById('backdrop').addEventListener('click', function () { toggleSidebar(true); });
   mobile.addEventListener('change', function (m) {
-    root.classList.toggle('sidebar-closed', m.matches || store.get('sidebar') === 'closed');
+    root.classList.toggle('sidebar-closed', m.matches || store.get('sidebar') !== 'open');
   });
 
   /* ── 소식 더 보기 ───────────────────── */

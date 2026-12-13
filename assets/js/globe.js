@@ -214,7 +214,9 @@
     requestAnimationFrame(frame);
   }
   stage.addEventListener('click', play);
-  window.addEventListener('resize', function () { resize(); if (finished) draw(1e6, 0); });
+  // 창 크기뿐 아니라 사이드바를 여닫아 판 크기가 바뀔 때도 다시 맞춤 (비율 깨짐 방지)
+  function refit() { resize(); if (finished || reduce) draw(1e6, 0); }
+  if (window.ResizeObserver) new ResizeObserver(refit).observe(stage); else window.addEventListener('resize', refit);
   new MutationObserver(function () { if (finished) draw(1e6, 0); }).observe(root, { attributes: true, attributeFilter: ['data-theme', 'data-lang'] });
   resize(); play();
 })();

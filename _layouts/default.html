@@ -33,14 +33,14 @@
       var theme = s.getItem('theme') ||
         (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
       d.setAttribute('data-theme', theme);
-      if (s.getItem('sidebar') === 'closed' || window.innerWidth < 900) d.classList.add('sidebar-closed');
+      if (s.getItem('sidebar') !== 'open' || window.innerWidth < 900) d.classList.add('sidebar-closed');   // 처음엔 닫힌 채로
     })();
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;500;600;700&family=Noto+Serif+SC:wght@300;400;500;600;700&display=swap">
   <link rel="stylesheet" href="{{ '/assets/fonts/cmu-serif.css' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   {% if page.math %}
   <script>
     window.MathJax = { svg: { fontCache: 'global' } };
@@ -102,6 +102,6 @@
       i18n: {{ site.data.i18n | jsonify }}
     };
   </script>
-  <script src="{{ '/assets/js/main.js' | relative_url }}"></script>
+  <script src="{{ '/assets/js/main.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 </body>
 </html>
