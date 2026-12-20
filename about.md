@@ -62,8 +62,8 @@ heading: { ko: "소개", en: "About Me", zh: "关于我" }
 
 <ul class="cv-list">
   <li>한국어 · 원어민</li>
-  <li>영어 · 원어민</li>
-  <li>중국어 · 원어민</li>
+  <li>영어 · 원어민 (OPIc AL)</li>
+  <li>중국어 · 원어민 (HSK 6급 · HSKK 고급)</li>
 </ul>
 
 </div>
@@ -124,8 +124,8 @@ heading: { ko: "소개", en: "About Me", zh: "关于我" }
 
 <ul class="cv-list">
   <li>Korean · Native</li>
-  <li>English · Native</li>
-  <li>Chinese · Native</li>
+  <li>English · Native (OPIc AL)</li>
+  <li>Chinese · Native (HSK Level 6 · HSKK Advanced)</li>
 </ul>
 
 </div>
@@ -185,8 +185,8 @@ heading: { ko: "소개", en: "About Me", zh: "关于我" }
 
 <ul class="cv-list">
   <li>韩语 · 母语</li>
-  <li>英语 · 母语</li>
-  <li>中文 · 母语</li>
+  <li>英语 · 母语（OPIc AL）</li>
+  <li>中文 · 母语（HSK 六级 · HSKK 高级）</li>
 </ul>
 
 </div>
