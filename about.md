@@ -185,8 +185,8 @@ heading: { ko: "소개", en: "About Me", zh: "关于我" }
 
 <ul class="cv-list">
   <li>韩语 · 母语</li>
-  <li>英语 · 母语（OPIc AL）</li>
-  <li>中文 · 母语（HSK 六级 · HSKK 高级）</li>
+  <li>英语 · 精通（OPIc AL）</li>
+  <li>中文 · 精通（HSK 六级 · HSKK 高级）</li>
 </ul>
 
 </div>
