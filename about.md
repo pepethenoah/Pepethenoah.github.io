@@ -133,7 +133,7 @@ heading: { ko: "소개", en: "About Me", zh: "关于我" }
 <div data-l="zh" markdown="1">
 
 <div class="about-intro">
-<p>你好，我是吴挪亚。目前就读于北京大学元培学院，学习国际关系，现因在韩国服兵役暂时休学。</p>
+<p>你好，我是吴挪亚。目前在北京大学国际关系学院读书，现因在韩国服兵役暂时休学。</p>
 <p>我希望成为一名外交官，也希望尽可能多地积累不同的经历。</p>
 <p class="interests"><span class="interests-label">研究兴趣</span><span class="chip">比较外交政策</span><span class="chip">公共外交</span><span class="chip">博弈论</span></p>
 <ul class="link-list">
