@@ -58,6 +58,14 @@ heading: { ko: "소개", en: "About Me", zh: "关于我" }
   <li>베이징대학교 HSBC 경영대학원(PHBS) 학부 장학금, 2023 – 2024</li>
 </ul>
 
+## 언어
+
+<ul class="cv-list">
+  <li>한국어 · 원어민</li>
+  <li>영어 · 원어민</li>
+  <li>중국어 · 원어민</li>
+</ul>
+
 </div>
 
 <div data-l="en" markdown="1">
@@ -112,6 +120,14 @@ heading: { ko: "소개", en: "About Me", zh: "关于我" }
   <li>PHBS Undergraduate Scholarship, Peking University HSBC Business School, 2023 – 2024</li>
 </ul>
 
+## Languages
+
+<ul class="cv-list">
+  <li>Korean · Native</li>
+  <li>English · Native</li>
+  <li>Chinese · Native</li>
+</ul>
+
 </div>
 
 <div data-l="zh" markdown="1">
@@ -163,6 +179,14 @@ heading: { ko: "소개", en: "About Me", zh: "关于我" }
 <ul class="cv-list">
   <li>北京大学优秀课程论文奖（政治哲学方向），2024 – 2025 学年</li>
   <li>北京大学汇丰商学院本科生奖学金，2023 – 2024</li>
+</ul>
+
+## 语言能力
+
+<ul class="cv-list">
+  <li>韩语 · 母语</li>
+  <li>英语 · 母语</li>
+  <li>中文 · 母语</li>
 </ul>
 
 </div>
